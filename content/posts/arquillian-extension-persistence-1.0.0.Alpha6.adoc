@@ -13,15 +13,15 @@ Big thanks go to Marco Cella, Matti Linnanvuori, Bernard Łabno, Tiago Wanke Mar
 
 h3(highlights). Some of the highlights in this release
 
-<i class="icon-star"></i> Transaction support has been replaced with link:http://arquillian.org/modules/transaction-extension/.[Transaction Extension] By default the JTA implementation is included. The only thing you will need to change in your tests is the import sttement for the `Transactional` annotation. From now on it's under `org.jboss.arquillian.transaction.api.annotation`.
+icon:icon:fa-star[] Transaction support has been replaced with https://arquillian.org/modules/transaction-extension/.[Transaction Extension] By default the JTA implementation is included. The only thing you will need to change in your tests is the import sttement for the `Transactional` annotation. From now on it's under `org.jboss.arquillian.transaction.api.annotation`.
 
-<i class="icon-star"></i> Support for row ordering when comparing datasets. When using Generated ID's for instance, such as UUID's, the rows need to be sorted in order for the DbUnit comparison to pass. If they are not ordered, then the assertion is unreliable.
+icon:icon:fa-star[] Support for row ordering when comparing datasets. When using Generated ID's for instance, such as UUID's, the rows need to be sorted in order for the DbUnit comparison to pass. If they are not ordered, then the assertion is unreliable.
 
-<i class="icon-star"></i> Improved error reporting, including rows comparision and misconfigured entries.
+icon:icon:fa-star[] Improved error reporting, including rows comparision and misconfigured entries.
 
-<i class="icon-star"></i> DTD support for flat XML data sets (DBUnit feature).
+icon:icon:fa-star[] DTD support for flat XML data sets (DBUnit feature).
 
-<i class="icon-star"></i> Proper support for multiple line SQL scripts with comments (ANSI SQL compliant)
+icon:icon:fa-star[] Proper support for multiple line SQL scripts with comments (ANSI SQL compliant)
 
 We've also extended our test suite by adding Apache Derby to our continuous integration pipeline.
 
@@ -29,6 +29,6 @@ p(important). %*_Important change_*: We re-groupped configuration entries `arqui
 	_persistence_ - for all basic settings
 	_persistence-dbunit_ - for DBUnit specific configuration
 	_persistence-script_ - for SQL related things
-Please refer to our link:https://docs.jboss.org/author/display/ARQ/Persistence#Persistence-Additionalconfiguration[confluence documentation] for detailed description.%
+Please refer to our https://docs.jboss.org/author/display/ARQ/Persistence#Persistence-Additionalconfiguration[confluence documentation] for detailed description.%
 
 We look forward to hearing your feedback about this release in the link:#{site.project_space}![community forums]

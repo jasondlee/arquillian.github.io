@@ -10,14 +10,14 @@ We have bunch of small but important improvements in our extension for all QUnit
 
 === Highlighted Features
 
-- <i class="icon-star"></i> Compatibility with post Alpha Arquillian Graphene and Arquillian Drone components :=
+- icon:icon:fa-star[] Compatibility with post Alpha Arquillian Graphene and Arquillian Drone components :=
 You can run Arquillian QUnit against CR/GA versions of Arquillian Graphene and Arquillian Drone components. =:
 
-- <i class="icon-star"></i> Distinction between error and failure reporting :=
+- icon:icon:fa-star[] Distinction between error and failure reporting :=
 Failed QUnit assertion(s) inside a QUnit test lead to test failure. =:
 
-- <i class="icon-star"></i> Better and cleaner logging :=
+- icon:icon:fa-star[] Better and cleaner logging :=
 Undesired HtmlUnit warnings and logs have been removed. =:
 
-- <i class="icon-star"></i> Better error propagation after creating a hook on the Arquillian lifecycle :=
+- icon:icon:fa-star[] Better error propagation after creating a hook on the Arquillian lifecycle :=
 Possible errors during the Arquillian lifecycle are correctly propagated and the end user has a better understanding of the error cause. =:

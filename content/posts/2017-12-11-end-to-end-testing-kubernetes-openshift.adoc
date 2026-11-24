@@ -20,7 +20,7 @@ Arquillian Community understands this pain, and continuously strive to provide u
 experience for writing integration tests with ease by bringing their tests to the real environment and
 deploy with confidence like never before.
 
-With this blog post, we aim at showcasing integration tests for your Kubernetes or OpenShift clusters using just link:https://github.com/arquillian/arquillian-cube.[Arquillian Cube] Moving a step further, we also demonstrate building and deploying from scratch, applications with no deployment configuration, leveraging the power of link:https://maven.fabric8.io/[Fabric8 Maven Plugin] along with the Arquillian Cube Extension.
+With this blog post, we aim at showcasing integration tests for your Kubernetes or OpenShift clusters using just https://github.com/arquillian/arquillian-cube.[Arquillian Cube] Moving a step further, we also demonstrate building and deploying from scratch, applications with no deployment configuration, leveraging the power of https://maven.fabric8.io/[Fabric8 Maven Plugin] along with the Arquillian Cube Extension.
 
 The key point here is that if OpenShift or Kubernetes is used as deployable platform in production, your tests are executed in a the same environment as it will be in production, so your tests are even more real than before.
 
@@ -36,25 +36,25 @@ examples to help you get started with ease.*
 Deploying a sample PHP Guestbook application with Redis on Kubernetes from the resource descriptor
 manifest file and testing it using Arquillian Cube Extension for Kubernetes and Kubernetes custom assertions.
 
-Source: link:https://github.com/arquillian-testing-microservices/kubernetes-deployment-testing[arquillian-testing-microservices/kubernetes-deployment-testing]
+Source: https://github.com/arquillian-testing-microservices/kubernetes-deployment-testing[arquillian-testing-microservices/kubernetes-deployment-testing]
 
 === Example 2
 
 Deploying a Wordpress and My SQL application to OpenShift from a Template file and testing it using Arquillian
 Cube Extension for OpenShift and  Fabric8 OpenShift Client.
 
-Source: link:https://github.com/arquillian-testing-microservices/openshift-deployment-testing[arquillian-testing-microservices/openshift-deployment-testing]
+Source: https://github.com/arquillian-testing-microservices/openshift-deployment-testing[arquillian-testing-microservices/openshift-deployment-testing]
 
 === Example 3
 
 Building and deploying a sample SpringBoot GuestBook application with zero deployment configuration using
-link:https://maven.fabric8.io/[Fabric8 Maven Plugin] and link:https://github.com/arquillian/arquillian-cube[Arquillian Cube Extension] .
+https://maven.fabric8.io/[Fabric8 Maven Plugin] and https://github.com/arquillian/arquillian-cube[Arquillian Cube Extension] .
 
 Fabric8 Maven Plugin aids in building Docker images and creating Kubernetes and OpenShift resource
 descriptors for the application that allows for a quick ramp-up with some opinionated defaults and Arquillian
 Cube Extension deploys the application from the generated resource descriptors and then executes deployment tests.
 
-Source: link:https://github.com/arquillian-testing-microservices/zero-config-deployment-test[arquillian-testing-microservices/zero-config-deployment-test]
+Source: https://github.com/arquillian-testing-microservices/zero-config-deployment-test[arquillian-testing-microservices/zero-config-deployment-test]
 
 == Step By Step Guide To Writing Deployment Tests
 
@@ -65,7 +65,7 @@ Source: link:https://github.com/arquillian-testing-microservices/zero-config-dep
 One of the pre-requisites for Arquillian Kube Extension, is to have Kubernetes or OpenShift cluster running on
 your host machine.
 
-An easy way to setup Kubernetes or OpenShift cluster locally is using link:https://github.com/kubernetes/minikube[Minikube] and link:https://github.com/minishift/minishift[Minishift] respectively.
+An easy way to setup Kubernetes or OpenShift cluster locally is using https://github.com/kubernetes/minikube[Minikube] and https://github.com/minishift/minishift[Minishift] respectively.
 
 === Step 2: Adding Arquillian Kube Dependencies to your project
 
@@ -237,7 +237,7 @@ default, or explicity configured otherwise.
 
 === Step 4: Using Assertion Libraries
 
-Optionally, using link:https://github.com/fabric8io/fabric8/tree/master/components/kubernetes-assertions[Fabric8 Kubernetes Assertions] , a nice library based on assert4j, aids in performing
+Optionally, using https://github.com/fabric8io/fabric8/tree/master/components/kubernetes-assertions[Fabric8 Kubernetes Assertions] , a nice library based on assert4j, aids in performing
 meaningful and expressive assertions on top of the Kubernetes/OpenShift model.
 
 To enable Fabric8 Kubernetes Assertions in your test, include the following dependency in the pom.xml
@@ -254,7 +254,7 @@ To enable Fabric8 Kubernetes Assertions in your test, include the following depe
 Once everything is ready, Arquillian Kube runs your tests, enriched with resources required to access service
 and finally cleaning up everything after the testing is over.
 
-For more details and available configuration options check link:http://arquillian.org/arquillian-cube/#_kubernetes.[arquillian kube documentation]
+For more details and available configuration options check https://arquillian.org/arquillian-cube/#_kubernetes.[arquillian kube documentation]
 
 === Building Docker Images and creating Resource Descriptors.
 
@@ -292,7 +292,7 @@ Alternatively, you can manually add the following plugin definition to your pom.
     </executions>
 </plugin>
 
-For more and complete configuration details check out link:https://maven.fabric8.io/.[fabric8 maven plugin documentation]
+For more and complete configuration details check out https://maven.fabric8.io/.[fabric8 maven plugin documentation]
 
 == Summary
 

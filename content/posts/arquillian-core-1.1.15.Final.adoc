@@ -10,9 +10,9 @@ We have released yet another minor version of Arquillian Core. This time with lo
 
 === Support for new TestNG versions
 
-Finally, we have a fix landed in link:https://github.com/cbeust/testng/issues/1426[TestNG] and Arquillian Core, supporting newer versions of TestNG. So grab it while it's hot.
+Finally, we have a fix landed in https://github.com/cbeust/testng/issues/1426[TestNG] and Arquillian Core, supporting newer versions of TestNG. So grab it while it's hot.
 
-One important note here if you want to rely only on Maven Central repository - TestNG `6.12` is not in Maven Central and `6.13` refers to JCommander version which is also not in Maven Central (sic!). You can read about the problem link:https://github.com/cbeust/testng/issues/1506.[here]
+One important note here if you want to rely only on Maven Central repository - TestNG `6.12` is not in Maven Central and `6.13` refers to JCommander version which is also not in Maven Central (sic!). You can read about the problem https://github.com/cbeust/testng/issues/1506.[here]
 
 You have two options to mitigate it:
 

@@ -50,6 +50,6 @@ public void shouldBeAbleToInjectMethodLevelThrowRule()
     bean.success();
 }
 ----
-See the link:http://www.jboss.org/byteman[Byteman Website] for more on how to write rules.
+See the https://www.jboss.org/byteman[Byteman Website] for more on how to write rules.
 
 Before we reach the final release we are planning to bring `BMScript` annotation and manual installment of rules during test execution.

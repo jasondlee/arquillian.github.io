@@ -101,35 +101,35 @@ Currently, Warp supports lifecycle callbacks for the Servlet and JSF lifecycles,
 
 === Some of the highlights in this release
 
-- <i class="icon-star"></i> Support for Servlet events :=
+- icon:icon:fa-star[] Support for Servlet events :=
 Warp gives you the ability to test any Servlet lifecycle with these two lifecycle annotations:
 
 `BeforeServlet` - triggered before the request is processed by the Servlet
 `AfterServlet` - triggered after the request is processed by the Servlet =:
 
-- <i class="icon-star"></i> Support for JSF lifecycle events (Phaser extension) :=
+- icon:icon:fa-star[] Support for JSF lifecycle events (Phaser extension) :=
 Warp's Phaser extension provides integration with the JSF lifecycle. You can use these lifecycle annotations to test the application in any JSF phase:
 
 `BeforePhase(Phase)` - triggered before the given JSF phase is executed
 `AfterPhase(Phase)` - triggered after the given JSF phase is executed =:
 
-- <i class="icon-star"></i> Compatible with any HTTP client :=
+- icon:icon:fa-star[] Compatible with any HTTP client :=
 Warp works with any HTTP client: Selenium, HtmlUnit, HttpUnit, REST client, JavaScript test, Android device. No boundaries here! =:
 
-- <i class="icon-star"></i> Open to more protocols  :=
+- icon:icon:fa-star[] Open to more protocols  :=
 Only the HTTP protocol is supported currently, but other protocols can be supported as well! (An SPI will be defined in a later releases) =:
 
-- <i class="icon-star"></i> Open to more frameworks  :=
+- icon:icon:fa-star[] Open to more frameworks  :=
 Warp is designed to support any server-side web framework based on the Servlets API =:
 
 === Need to know more?
 
-You can find the complete Maven-based sample usage in the link:https://github.com/arquillian/arquillian-showcase/tree/master/warp.[Arquillian Showcase]
+You can find the complete Maven-based sample usage in the https://github.com/arquillian/arquillian-showcase/tree/master/warp.[Arquillian Showcase]
 
 Additionally, you can look at the functional tests in the Warp test suite:
 
-* link:https://github.com/arquillian/arquillian-extension-warp/blob/1.0.0.Alpha1/ftest/src/test/java/org/jboss/arquillian/warp/ftest/WarpBasicTest.java[Servlet integration]
-* link:https://github.com/arquillian/arquillian-extension-warp/blob/1.0.0.Alpha1/extension/phaser-ftest/src/test/java/org/jboss/arquillian/warp/extension/phaser/ftest/PhaserBasicTest.java[Phaser (JSF) integration]
+* https://github.com/arquillian/arquillian-extension-warp/blob/1.0.0.Alpha1/ftest/src/test/java/org/jboss/arquillian/warp/ftest/WarpBasicTest.java[Servlet integration]
+* https://github.com/arquillian/arquillian-extension-warp/blob/1.0.0.Alpha1/extension/phaser-ftest/src/test/java/org/jboss/arquillian/warp/extension/phaser/ftest/PhaserBasicTest.java[Phaser (JSF) integration]
 
 === Roadmap
 

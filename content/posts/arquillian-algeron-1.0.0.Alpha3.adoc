@@ -9,11 +9,11 @@ tags: [announcement]
 ---
 p(important). %*_Important note_*: This extension was called **Arquillian Pact** before version `1.0.0.Alpha5`, so you should use this name when pulling dependencies from Maven Central.%
 
-Arquillian Pact is an extension for writing contract-driven tests which provides integration with link:https://docs.pact.io/[Pact] framework.
+Arquillian Pact is an extension for writing contract-driven tests which provides integration with https://docs.pact.io/[Pact] framework.
 
 === What's new
 
-<i class="icon-star"></i> **Skipping the deployment**
+icon:icon:fa-star[] **Skipping the deployment**
 
 In case of consumer driven contracts, there are two kinds of tests - consumer tests and provider tests. Usually in your CI environment you want to run provider tests against two different scenarios:
 
@@ -69,9 +69,9 @@ But if you set `skipDeployment` to `true`, lifecycle is slightly different:
 
 There is no additional "behind the scenes" Arquillian magic involved. Notice that with a simple attribute you can enable/disable how Arquillian behaves regarding the deployment lifecycle, and how you can reuse same test (DRY) for different scenarios.
 
-You can read more about this feature in link:https://github.com/arquillian/arquillian-algeron/tree/1.0.0.Alpha3#skip-deployment[Pact documentation]
+You can read more about this feature in https://github.com/arquillian/arquillian-algeron/tree/1.0.0.Alpha3#skip-deployment[Pact documentation]
 
-<i class="icon-star"></i> **Provider states with parameters introduced in Version 3 of Pact Spec**
+icon:icon:fa-star[] **Provider states with parameters introduced in Version 3 of Pact Spec**
 
 You can also use parameters for defining __pact states__. This feature is introduced in version 3 of pact contract files.
 
@@ -104,7 +104,7 @@ public void testStateMethod(Map<String, Object> params) {
     assertThat(params).containsEntry("name", "Alexandra");
 }
 ----
-<i class="icon-star"></i> **Pact Publisher mechanism**
+icon:icon:fa-star[] **Pact Publisher mechanism**
 
 Arquillian Pact also offers additional ways to of publishing "pact" contract files comparing to what Pact itself is providing. With Pact you usually need to relay on the build tool to publish "pact" files. Pact offers a Maven and Gradle plugin for publishing contracts to Pact Broker, but if you want to use Git repository or sharing contracts through an arbitrary folder, then you’ll need to start hacking the build tool which is not always as easy as it should be :)
 
@@ -135,14 +135,14 @@ It is important to note that by default `publishContracts` configuration attribu
 
 You can set `outputFolder` value using Java system property.
 
-You can read more about this feature in link:https://github.com/arquillian/arquillian-algeron/tree/1.0.0.Alpha3#pact-publisher[Pact documentation]
+You can read more about this feature in https://github.com/arquillian/arquillian-algeron/tree/1.0.0.Alpha3#pact-publisher[Pact documentation]
 
 === Bug fixing
 
-<i class="icon-star"></i> **GitPactLoader - password field as passphrase bug**
+icon:icon:fa-star[] **GitPactLoader - password field as passphrase bug**
 
-`GitPactLoader` was using password field as passphrase which is totally wrong since passphrase of a private key is not a password. link:https://github.com/arquillian/arquillian-algeron/issues/31[issue-31]
+`GitPactLoader` was using password field as passphrase which is totally wrong since passphrase of a private key is not a password. https://github.com/arquillian/arquillian-algeron/issues/31[issue-31]
 
-<i class="icon-star"></i> **GitPactLoader - always using default key**
+icon:icon:fa-star[] **GitPactLoader - always using default key**
 
 `GitPactLoader` was always using default key instead of the one in current user home directory.

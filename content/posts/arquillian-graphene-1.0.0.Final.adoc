@@ -30,11 +30,11 @@ While Selenium project is focusing on unified API, integration with variety of b
 
 === Availability
 
-The Graphene bits are available in link:https://repository.jboss.org/nexus,[JBoss Community artifact repository] dual-licensed under LGPL v2.1 (backward-compatibility) and ASL v2.0 (which uses rest of the Arquillian sub-projects).
+The Graphene bits are available in https://repository.jboss.org/nexus,[JBoss Community artifact repository] dual-licensed under LGPL v2.1 (backward-compatibility) and ASL v2.0 (which uses rest of the Arquillian sub-projects).
 
 For those who are already using Graphene in a Maven project, you can simply update the version to `1.0.0.Final`.
 
-You can start with the tests using our link:https://docs.jboss.org/author/display/ARQGRA/Getting+Started.[Getting Started with the JBoss Maven repository guide]
+You can start with the tests using our https://docs.jboss.org/author/display/ARQGRA/Getting+Started.[Getting Started with the JBoss Maven repository guide]
 
 === The Future
 
@@ -57,7 +57,7 @@ If you enjoy testing and you are unsatisfied with the current browser automation
 
 === Project Links
 
-* link:https://community.jboss.org/wiki/ArquillianGraphene[Home page]
-* link:https://github.com/arquillian/arquillian-graphene[Source code]
-* link:https://docs.jboss.org/author/display/ARQGRA/Home[Documentation]
-* link:https://issues.jboss.org/browse/ARQGRA[Issue tracker]
+* https://community.jboss.org/wiki/ArquillianGraphene[Home page]
+* https://github.com/arquillian/arquillian-graphene[Source code]
+* https://docs.jboss.org/author/display/ARQGRA/Home[Documentation]
+* https://issues.jboss.org/browse/ARQGRA[Issue tracker]

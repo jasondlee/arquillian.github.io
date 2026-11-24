@@ -20,7 +20,7 @@ The issue was especially perceptible with Warp on the WildFly / Undertow contain
 
 === Filter chain fixed
 
-We have identified integration issues between `WarpFilter` and frameworks that use custom filters such as link:http://ocpsoft.org/rewrite/.[OCPSoft Rewrite]
+We have identified integration issues between `WarpFilter` and frameworks that use custom filters such as https://ocpsoft.org/rewrite/.[OCPSoft Rewrite]
 
 Warp is now the first filter in the chain of filters - it is configured to be prepended to other filters (still it may theoretically compete with other filters configured the same way).
 
@@ -32,7 +32,7 @@ Besides full compatibility with WildFly / EAP / JBoss AS, Warp now works just fi
 
 === What's next?
 
-I think we have stabilized a fair amount of integration issues and we are close to fully passing the link:https://arquillian.ci.cloudbees.com/view/Extensions/job/Arquillian-Extension-Warp-Containers/.[interoperability tests]
+I think we have stabilized a fair amount of integration issues and we are close to fully passing the https://arquillian.ci.cloudbees.com/view/Extensions/job/Arquillian-Extension-Warp-Containers/.[interoperability tests]
 
 But still there are some features that are missing, such as:
 

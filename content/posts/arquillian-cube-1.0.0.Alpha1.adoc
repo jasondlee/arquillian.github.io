@@ -21,29 +21,29 @@ This gives you the chance to scale up from a integration/functional test level a
 It's was named Cube simply because:
 
 * Docker is like a cube
-* link:http://en.memory-alpha.org/wiki/Borg_cube[The Borg] starship is named a cube and because we are moving tests close to production we can say that "resistance is futile, all bugs will be assimilated".
+* https://en.memory-alpha.org/wiki/Borg_cube[The Borg] starship is named a cube and because we are moving tests close to production we can say that "resistance is futile, all bugs will be assimilated".
 
 === How does it work?
 
 Arquillian Cube communicates with the Docker server via its remote REST API. You can build/create/start/stop/remove Docker instances with all the normal Docker features you're used to.
 
-p(warning). %Arquillian Cube Docker currently require the Docker server to run with TCP communication enabled. Read the link:https://github.com/arquillian/arquillian-cube#preliminaries[preliminaries] for detail information on how to set it up. Unix Socket support will be added in a later version.%
+p(warning). %Arquillian Cube Docker currently require the Docker server to run with TCP communication enabled. Read the https://github.com/arquillian/arquillian-cube#preliminaries[preliminaries] for detail information on how to set it up. Unix Socket support will be added in a later version.%
 
 h3(highlights). What's included in the Alpha1 release?
 
-- <i class="icon-star"></i> link:#pull_repository[Pulling images] from custom repository :=
+- icon:icon:fa-star[] link:#pull_repository[Pulling images] from custom repository :=
 
 =:
 
-- <i class="icon-star"></i> link:#configuration[Extendable configuration] :=
+- icon:icon:fa-star[] link:#configuration[Extendable configuration] :=
 
 =:
 
-- <i class="icon-star"></i> link:#build[Building images] as part of test lifecycle :=
+- icon:icon:fa-star[] link:#build[Building images] as part of test lifecycle :=
 
 =:
 
-- <i class="icon-star"></i> Integration with link:#arquillian_container[Arquillian Container] :=
+- icon:icon:fa-star[] Integration with link:#arquillian_container[Arquillian Container] :=
 
 =:
 
@@ -52,7 +52,7 @@ h3(highlights). What's included in the Alpha1 release?
 
 h4(#pull_repository). Pulling images
 
-By default, when you refer to a Docker image by it's id, Cube will use the official link:http://registry.hub.docker.com[registry.hub.docker.com] registry to look for images.
+By default, when you refer to a Docker image by it's id, Cube will use the official https://registry.hub.docker.com[registry.hub.docker.com] registry to look for images.
 
 If you're running your own Docker registry, either locally or remote, you can reconfigure Cube to use that one instead via the `dockerRegistry` configuration option.
 
@@ -100,7 +100,7 @@ portBindings:
      port: 8089
 ----
 
-For a more complete overview of the configuration options please refer to the link:https://github.com/arquillian/arquillian-cube#configuration.[documentation]
+For a more complete overview of the configuration options please refer to the https://github.com/arquillian/arquillian-cube#configuration.[documentation]
 
 
 h4(#build). Building images
@@ -119,7 +119,7 @@ portBindings:
    - exposedPort: 8089/tcp
      port: 8089
 ----
-For more information on building please refer to the link:https://github.com/arquillian/arquillian-cube#building-containers.[documentation]
+For more information on building please refer to the https://github.com/arquillian/arquillian-cube#building-containers.[documentation]
 
 h4(#arquillian_container). Arquillian Container
 
@@ -151,7 +151,7 @@ Arquillian Cube address these issues by automatically remapping and updating the
 
 === Documentation
 
-For more information on how this all work, what you can configure etc please see the complete link:https://github.com/arquillian/arquillian-cube#arquillian-cube[documentation]
+For more information on how this all work, what you can configure etc please see the complete https://github.com/arquillian/arquillian-cube#arquillian-cube[documentation]
 
 === What's coming next?
 

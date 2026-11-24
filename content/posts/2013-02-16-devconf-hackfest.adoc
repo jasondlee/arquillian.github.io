@@ -19,13 +19,13 @@ One of the hacks that was started during the link:/blog/2012/11/15/devoxx-2012-h
 
 Why would Gradle use Arquillian for this? It's a simple matter of focus. Gradle care about build systems and don't have the resources to implement support for all the Containers. Arquillian on the other hand care very much of the Containers and already support much more than Gradle currently do in this area. Perfect combination of two tools with different capabilities.
 
-You can read up on some of the link:https://community.jboss.org/thread/213638[discussions] and see look at the early link:https://github.com/aslakknutsen/arquillian-gradle-plugin.[prototype]
+You can read up on some of the https://community.jboss.org/thread/213638[discussions] and see look at the early https://github.com/aslakknutsen/arquillian-gradle-plugin.[prototype]
 
-The end goal would be to match as much as possible of the link:https://github.com/gradle/gradle/blob/master/design-docs/deploying-applications-for-testing.md[Gradle Design docs] and have Arquillian be the internal runner.
+The end goal would be to match as much as possible of the https://github.com/gradle/gradle/blob/master/design-docs/deploying-applications-for-testing.md[Gradle Design docs] and have Arquillian be the internal runner.
 
 ==== Arquillian Forge Plugin - Extensions
 
-link:http://forge.jboss.org/[JBoss Forge] is best described by them selves.
+https://forge.jboss.org/[JBoss Forge] is best described by them selves.
 
 [quote]
 ____
@@ -35,7 +35,7 @@ ____
 ____
 A core framework for rapid-application development in a standards-based environment. Plugins / incremental project enhancement for Java EE, and more.
 ____
-There exists already an link:https://github.com/forge/plugin-arquillian[Arquillian Plugin] for Forge which handles setup of Arquillian Core and Container dependencies, Container configuration and simple TestClass generation.
+There exists already an https://github.com/forge/plugin-arquillian[Arquillian Plugin] for Forge which handles setup of Arquillian Core and Container dependencies, Container configuration and simple TestClass generation.
 
 But the missing bit is set up and support for the Arquillian Extensions. This hack should be able to answer, by using Forge, questions like:
 * How do I setup Drone, Persistence, Transactions?
@@ -44,11 +44,11 @@ But the missing bit is set up and support for the Arquillian Extensions. This ha
 
 ==== Arquillian Warp
 
-link:https://github.com/arquillian/arquillian-extension-warp[Arquillian Warp] fills the void between client-side and server-side testing. Using Warp, you can initiate an HTTP request using a client-side testing tool such as WebDriver and, in the same request cycle, execute in-container server-side tests. This powerful combination lets you cover integration across client and server.
+https://github.com/arquillian/arquillian-extension-warp[Arquillian Warp] fills the void between client-side and server-side testing. Using Warp, you can initiate an HTTP request using a client-side testing tool such as WebDriver and, in the same request cycle, execute in-container server-side tests. This powerful combination lets you cover integration across client and server.
 
 ===== SeamTest
 
-Warp leverages any HTTP client (such as httpclient or WebDriver), to produce testable requests and provides server-side hooks which allows you to execute arbitrary logic in any part of the request lifecycle. However the fact that developer needs to provide HTTP request in order to test is limiting - sometimes you need to test using any request type: such as conversations. The goal is designing an API and implementation for testing sequence of requests without providing an HTTP client logic. (This extension should provide a migration layer for link:http://docs.jboss.org/seam/2.0.1.GA/reference/en/html/testing.html[SeamTest] )
+Warp leverages any HTTP client (such as httpclient or WebDriver), to produce testable requests and provides server-side hooks which allows you to execute arbitrary logic in any part of the request lifecycle. However the fact that developer needs to provide HTTP request in order to test is limiting - sometimes you need to test using any request type: such as conversations. The goal is designing an API and implementation for testing sequence of requests without providing an HTTP client logic. (This extension should provide a migration layer for https://docs.jboss.org/seam/2.0.1.GA/reference/en/html/testing.html[SeamTest] )
 
 ===== CDI events
 
@@ -56,7 +56,7 @@ Warp plays nicely with IoC principles - your test does not need to tightly coupl
 
 ==== Arquillian Google Web Toolkit
 
-The link:https://developers.google.com/web-toolkit/[Google Web Toolkit (GWT)] is a development tool for building complex browser-based applications written in pure Java. The new Arquillian GWT extension brings true integration testing to GWT. This means that GWT integration tests can break free and execute in the actual runtime container instead of being tied to GWT's embedded Jetty server. Further it is now possible to combine GWT client-side and standard in-container tests in the same test class. This allows to test features without having to worry about the client-server bridge and should pave the way for future support of Arquillian Warp and Drone in GWT integration tests.
+The https://developers.google.com/web-toolkit/[Google Web Toolkit (GWT)] is a development tool for building complex browser-based applications written in pure Java. The new Arquillian GWT extension brings true integration testing to GWT. This means that GWT integration tests can break free and execute in the actual runtime container instead of being tied to GWT's embedded Jetty server. Further it is now possible to combine GWT client-side and standard in-container tests in the same test class. This allows to test features without having to worry about the client-server bridge and should pave the way for future support of Arquillian Warp and Drone in GWT integration tests.
 
 ===== Remove the need for GwtArchive
 
@@ -94,19 +94,19 @@ We are going to use the free Hackfest at DevConf 2013 as an opportunity to put o
 
 * When: Saturday February 23 12:30 - 18:30 CET, Sunday February 24 09:00 - 18:30 CET, Monday February 25 09:00 - 17:00 CET
 * Where: Hackfest at DevConf 2013 (Masaryk University, Faculty of Informatics, Brno, Czech Republic)
-* Conference URL: link:http://devconf.cz/[http://devconf.cz/]
-* Hashtag: link:https://twitter.com/search/%23hackdevconf[#hackdevconf] and link:https://twitter.com/search/%23arquillian[#arquillian]
-* Lanyrd: link:http://lanyrd.com/2013/hackdevconf/[http://lanyrd.com/2013/hackdevconf/]
+* Conference URL: https://devconf.cz/[http://devconf.cz/]
+* Hashtag: https://twitter.com/search/%23hackdevconf[#hackdevconf] and https://twitter.com/search/%23arquillian[#arquillian]
+* Lanyrd: https://lanyrd.com/2013/hackdevconf/[http://lanyrd.com/2013/hackdevconf/]
 * IRC: ##{site.irc_channel} on Freenode
 
 Of course, anyone is welcome to hack on these ideas at anytime from anywhere. This is open source!
 
 ==== Who will be there hacking?
 
-* link:https://github.com/kpiwko[Karel Piwko] (Arquillian Drone Lead)
-* link:https://github.com/lfryc[Lukáš Fryč] (Arquillian Warp & Graphene Lead)
-* link:https://github.com/mojavelinux[Dan Allen] (Arquillian team member)
-* link:http://github.com/aslakknutsen[Aslak Knutsen] (Arquillian Lead)
+* https://github.com/kpiwko[Karel Piwko] (Arquillian Drone Lead)
+* https://github.com/lfryc[Lukáš Fryč] (Arquillian Warp & Graphene Lead)
+* https://github.com/mojavelinux[Dan Allen] (Arquillian team member)
+* https://github.com/aslakknutsen[Aslak Knutsen] (Arquillian Lead)
 * *You*
 
 *Happy hacking!*

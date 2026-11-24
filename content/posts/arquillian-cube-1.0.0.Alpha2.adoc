@@ -8,7 +8,7 @@ tags: [announcement]
 ---
 h3(highlights). What's included in the Alpha2 release?
 
-- <i class="icon-star"></i> Configurable Polling sleep time :=
+- icon:icon:fa-star[] Configurable Polling sleep time :=
 You can now configure the timeout for Cube to wait for a Docker container to start when using the polling await strategy using the following configuration:
 
 [source]
@@ -18,10 +18,10 @@ await:
   sleepPollingTime: 200 s
   iterations: 3
 ----
-See the link:https://github.com/arquillian/arquillian-cube#await[documentation] for more information
+See the https://github.com/arquillian/arquillian-cube#await[documentation] for more information
 =:
 
-- <i class="icon-star"></i> New port binding configuration parameters :=
+- icon:icon:fa-star[] New port binding configuration parameters :=
 
 In Alpha1 we used the following portBinding syntax:
 

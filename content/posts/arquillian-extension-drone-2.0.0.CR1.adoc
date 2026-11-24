@@ -10,8 +10,8 @@ image::/images/blog/drone_400.png[]
 
 In this release, there has been added support for two cloud-based browser/mobile automated testing solutions:
 
-<i class="icon-star"></i> BrowserStack
-<i class="icon-star"></i> Sauce Labs
+icon:icon:fa-star[] BrowserStack
+icon:icon:fa-star[] Sauce Labs
 
 Both implementations have been added as additional Arquillian Drone extensions. They are not included in the arquillian-drone-webdriver-depchain, so you need to explicitly specify the dependencies (but their versions are managed by Arquillian Drone Bom):
 
@@ -37,4 +37,4 @@ For Sauce Labs
 ----
 Both extensions behave as a standard WebDriver, so you can easily integrate them into your existing test suites. You just have to specify some necessary parameters there in your arquillian descriptor such as username, access.key and the combination of the testing platform and browser.
 Both extensions supports also local testing and running appropriate binary when needed and required.
-For more information see the link:https://github.com/arquillian/arquillian-extension-drone/tree/master/extension/arquillian-drone-browserstack-extension[BrowserStack README] and link:https://github.com/arquillian/arquillian-extension-drone/tree/master/extension/arquillian-drone-saucelabs-extension[SauceLabs README]
+For more information see the https://github.com/arquillian/arquillian-extension-drone/tree/master/extension/arquillian-drone-browserstack-extension[BrowserStack README] and https://github.com/arquillian/arquillian-extension-drone/tree/master/extension/arquillian-drone-saucelabs-extension[SauceLabs README]

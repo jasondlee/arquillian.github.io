@@ -12,7 +12,7 @@ So without any further ado, let’s look at the new shiny features!
 
 === Highlighted Features
 
-- <i class="icon-star"></i> Renaming Warp API methods :=
+- icon:icon:fa-star[] Renaming Warp API methods :=
 The API methods were renamed according to the results of our public survey. (link:#renaming-warp-api)[read more] =:
 
 In the simplest scenario you want to inspect the first request after performing a given client activity. For this purpose, you can use a basic Warp API known from Alpha1:
@@ -27,9 +27,9 @@ This will intercept the first request coming from the client and ignore the rest
 
 Additionally, Warp will ignore requests for <tt>favicon.ico</tt> which could fail your test unexpectadly.
 
-You can find more samples for this link:https://github.com/arquillian/arquillian-extension-warp/blob/1.0.0.Alpha2/api/src/test/java/org/jboss/arquillian/warp/TestExecutionAPI.java#L62[API in a source] .
+You can find more samples for this https://github.com/arquillian/arquillian-extension-warp/blob/1.0.0.Alpha2/api/src/test/java/org/jboss/arquillian/warp/TestExecutionAPI.java#L62[API in a source] .
 
-- <i class="icon-star"></i> Anonymous and Inner Classes :=
+- icon:icon:fa-star[] Anonymous and Inner Classes :=
 It's now much easier to define a verification code, which is also more readable. =:
 
 In _Alpha1_, you had to use a _top-level_ or a _static inner classes_ to define inspections.
@@ -67,7 +67,7 @@ Warp
 
 This example showed how to use the new API together with anonymous inspections
 
-- <i class="icon-star"></i> Multiple Requests / Request Groups :=
+- icon:icon:fa-star[] Multiple Requests / Request Groups :=
 It is possible to intercept several requests during one Warp execution. =:
 
 Warp allows you to verify more than one request triggered by a single client activity. This allows you to verify e.g. a request for HTML page and all its resources (JS, CSS, images) separately. This feature is called _Request Groups_.
@@ -96,7 +96,7 @@ WarpResult result = Warp
 The _Request Groups_ execution returns a `WarpResult` which contains details about the finished execution. In order to access the results related to a specific group, you can give the group a name
 
 
-- <i class="icon-star"></i> Request Observers & Fluent API:=
+- icon:icon:fa-star[] Request Observers & Fluent API:=
 The new API for observing the correct request allows you to select which request should be verified on a server. =:
 
 When using _Request Groups_, all of the requests will be inspected by the inspections defined in that group. There might be one or more requests verified by each group.
@@ -121,38 +121,38 @@ import static org.jboss.arquillian.warp.client.filter.http.HttpFilters.request;
 
 In order to simplify writing the Warp specifications, you can define the observer using a fluent API and static factory methods.
 
-- <i class="icon-star"></i> Dependency Injection for Servlets and JSF :=
+- icon:icon:fa-star[] Dependency Injection for Servlets and JSF :=
 Test enrichers now allow the the injection of Servlet and JSF resources. (link:#servlet-jsf-enrichments)[read more] =:
 
-- <i class="icon-star"></i> Renaming Phaser to Warp JSF :=
+- icon:icon:fa-star[] Renaming Phaser to Warp JSF :=
 The JSF specific extension was renamed from Phaser to Warp JSF. (link:#renaming-phaser-to-warp-jsf)[read more] =:
 
-- <i class="icon-star"></i> Introduction of Dependency Chain :=
+- icon:icon:fa-star[] Introduction of Dependency Chain :=
 The dependency chain was introduced to bring in all necessary dependencies by specifying just one dependency. (link:#warp-dependency-chain)[read more] =:
 
-- <i class="icon-star"></i> Warp Extensions for REST and Spring MVC :=
+- icon:icon:fa-star[] Warp Extensions for REST and Spring MVC :=
 Thanks to link:/community/contributors/,[Jakub Narloch] we have two new additions to Arquillian Galaxy. (link:#warp-extensions-rest-spring)[read more] =:
 
 
 === Under the Hood
 
-- <i class="icon-star"></i> Usability and Debugging Improvements :=
+- icon:icon:fa-star[] Usability and Debugging Improvements :=
 A focus of Alpha2 was to polishing the way Warp behave in case of failures and on debuggability of Warp execution. =:
 
-- <i class="icon-star"></i> Validation of Warp Specification :=
+- icon:icon:fa-star[] Validation of Warp Specification :=
 Warp now validates that the number of observed requests match a number of expected requests. It also makes sure that all of defined lifecycle callbacks are executed on the server, to avoid any false positives. =:
 
 As you can see there are many of new features, so let's look at them separately:
 
 h3(#renaming-warp-api). Renaming Warp API
 
-After Alpha1 we link:https://community.jboss.org/message/777404#777404[got several requests] for clarifying the Warp high-level API:
+After Alpha1 we https://community.jboss.org/message/777404#777404[got several requests] for clarifying the Warp high-level API:
 
 [source]
 ----
 Warp.execute(ClientAction).verify(ServerAssertion)
 ----
-The link:https://docs.google.com/spreadsheet/viewform?formkey=dFlZeGI3ZklOUVlDX2M2V2owUkFmYVE6MQ[announced survey] helped us choose the new API. As a result, link:https://issues.jboss.org/secure/attachment/12358992/warp-api-method-naming-survey-responses.pdf[88&#37; of participants reported] they found this new API more natural:
+The https://docs.google.com/spreadsheet/viewform?formkey=dFlZeGI3ZklOUVlDX2M2V2owUkFmYVE6MQ[announced survey] helped us choose the new API. As a result, https://issues.jboss.org/secure/attachment/12358992/warp-api-method-naming-survey-responses.pdf[88&#37; of participants reported] they found this new API more natural:
 
 [source]
 ----
@@ -167,7 +167,7 @@ Warp was from the beginning built as a project that focused on any framework/tec
 Thus it's not surprising that there are already two extensions shaping out thanks to link:/community/contributors/:[Jakub Narloch]
 
 * link:/blog/2012/07/24/arquillian-extension-spring-1-0-0-Alpha2/[Spring MVC]
-* link:https://github.com/jmnarloch/arquillian-extension-warp-rest[REST]
+* https://github.com/jmnarloch/arquillian-extension-warp-rest[REST]
 
 h3(#warp-dependency-chain). Introduction of Dependency Chain
 
@@ -189,7 +189,7 @@ This declaration will bring Warp core, which supports Servlet API lifecycle call
 
 h3(#renaming-phaser-to-warp-jsf). Renaming Phaser to Warp JSF
 
-Initially we had created Phaser as the next generation of the successful link:http://www.jboss.org/jsfunit/.[JSFUnit] It occured to use that Phaser is an unfortunate name and it just makes it harded to understand the Arquillian eco-system.
+Initially we had created Phaser as the next generation of the successful https://www.jboss.org/jsfunit/.[JSFUnit] It occured to use that Phaser is an unfortunate name and it just makes it harded to understand the Arquillian eco-system.
 
 That's why we have come up with a simpler variant - so let me introduce the Warp JSF extension.
 
@@ -231,18 +231,18 @@ Now, you can not only inject all CDI managed beans (`Inject`), EJB beans (`EJB`)
 
 === Migration from Alpha1
 
-We've create a little link:https://gist.github.com/4275537[bash script] to convert the java source from Alpha1 API to Alpha2 that might help you with the upgrade.
+We've create a little https://gist.github.com/4275537[bash script] to convert the java source from Alpha1 API to Alpha2 that might help you with the upgrade.
 
 === How to Learn Warp?
 
-The best way now is to look at functional tests for link:https://github.com/arquillian/arquillian-extension-warp/tree/master/ftest/src/test/java/org/jboss/arquillian/warp/ftest[Warp] or link:https://github.com/arquillian/arquillian-extension-warp/tree/master/extension/jsf-ftest/src/test/java/org/jboss/arquillian/warp/jsf/ftest.[Warp JSF]
+The best way now is to look at functional tests for https://github.com/arquillian/arquillian-extension-warp/tree/master/ftest/src/test/java/org/jboss/arquillian/warp/ftest[Warp] or https://github.com/arquillian/arquillian-extension-warp/tree/master/extension/jsf-ftest/src/test/java/org/jboss/arquillian/warp/jsf/ftest.[Warp JSF]
 
 === Roadmap
 
 The roadmap to _Beta1_ is pretty clear:
 
 * documentation and guides
-* adding features known from link:http://docs.jboss.org/seam/2.0.1.GA/reference/en/html/testing.html[SeamTest] and link:http://www.jboss.org/jsfunit/[JSFUnit]
+* adding features known from https://docs.jboss.org/seam/2.0.1.GA/reference/en/html/testing.html[SeamTest] and https://www.jboss.org/jsfunit/[JSFUnit]
 * new injections and event hooks (e.g. improved CDI integration)
 * hardering and usability enhancements (here we rely on your issue reports!)
 

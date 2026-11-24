@@ -42,13 +42,13 @@ Unable to find strategy [change]. Did you mean [changed]?
 ----
 === Affected tests
 
-link:http://arquillian.org/smart-testing/#_affected[Affected] is one of the strategies in Smart Testing which let you find tests related to business code you have just changed. By default we transitively look up all related tests, but this can lead to a lot of tests being prioritized. Especially if you have deep hierarchies in your project.
+https://arquillian.org/smart-testing/#_affected[Affected] is one of the strategies in Smart Testing which let you find tests related to business code you have just changed. By default we transitively look up all related tests, but this can lead to a lot of tests being prioritized. Especially if you have deep hierarchies in your project.
 
 To find only immediate related tests we have introduced a configuration option `smart.testing.affected.transitivity` which you can set to `false`.
 
 === Asciidoctor Extensions
 
-We've created two link:http://asciidoctor.org/[Asciidoctor] link:https://github.com/arquillian/smart-testing/tree/bc450807a90af6902f24dbaf0b12962f1a120920/.asciidoctor/lib[extensions] to make documentation more resilient to changes and also to simplify the copy-paste process from documentation to your terminal.
+We've created two https://asciidoctor.org/[Asciidoctor] https://github.com/arquillian/smart-testing/tree/bc450807a90af6902f24dbaf0b12962f1a120920/.asciidoctor/lib[extensions] to make documentation more resilient to changes and also to simplify the copy-paste process from documentation to your terminal.
 
 First extension allows you to reference constants in the documentation from source code. For example to get the value represented by `SMART_TESTING_MODE` constant, add `const` macro in your document:
 

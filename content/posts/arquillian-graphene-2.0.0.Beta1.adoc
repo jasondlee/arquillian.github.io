@@ -10,23 +10,23 @@ This is the first and probably also the last Beta release. We've focused on stab
 
 h3(highlights). Highlighted Changes
 
-- <i class="icon-star"></i> Stabilization of API :=
+- icon:icon:fa-star[] Stabilization of API :=
 In Beta1, we have stabilized the API and removed all the deprecated parts from Alpha5. The API is now considered final and there should be no more changes to it on the way to the Final release.
 =:
 
-- <i class="icon-star"></i> Getting Started Guide :=
-Thanks to the amazing effort of link:https://github.com/jhuska,[Juraj Húska] we were able to rewrite the original link:/guides/functional_testing_using_graphene/[Functional Testing using Drone] guide to use Graphene 2. Even though it is targetting beginners of the Selenium WebDriver API, it will teache you best practices so you can write maintainable and efficient functional tests from day one.
+- icon:icon:fa-star[] Getting Started Guide :=
+Thanks to the amazing effort of https://github.com/jhuska,[Juraj Húska] we were able to rewrite the original link:/guides/functional_testing_using_graphene/[Functional Testing using Drone] guide to use Graphene 2. Even though it is targetting beginners of the Selenium WebDriver API, it will teache you best practices so you can write maintainable and efficient functional tests from day one.
 =:
 
-- <i class="icon-star"></i> Reference Documentation :=
-The link:https://docs.jboss.org/author/display/ARQGRA2/Home[Reference Documentation] was completed so that it reflects all features which are part of Graphene 2.0.
+- icon:icon:fa-star[] Reference Documentation :=
+The https://docs.jboss.org/author/display/ARQGRA2/Home[Reference Documentation] was completed so that it reflects all features which are part of Graphene 2.0.
 =:
 
-- <i class="icon-star"></i> JavaDoc for API and SPI Available Online :=
-We have finalized documentation of Java classes for link:https://repository.jboss.org/nexus/service/local/repositories/releases/archive/org/jboss/arquillian/graphene/graphene-webdriver-api/2.0.0.Beta1/graphene-webdriver-api-2.0.0.Beta1-javadoc.jar/!/index.html[API] and link:https://repository.jboss.org/nexus/service/local/repositories/releases/archive/org/jboss/arquillian/graphene/graphene-webdriver-spi/2.0.0.Beta1/graphene-webdriver-spi-2.0.0.Beta1-javadoc.jar/!/index.html[SPI] and made them available online. You can bookmark those links since they won't change in upcoming stable Graphene releases!
+- icon:icon:fa-star[] JavaDoc for API and SPI Available Online :=
+We have finalized documentation of Java classes for https://repository.jboss.org/nexus/service/local/repositories/releases/archive/org/jboss/arquillian/graphene/graphene-webdriver-api/2.0.0.Beta1/graphene-webdriver-api-2.0.0.Beta1-javadoc.jar/!/index.html[API] and https://repository.jboss.org/nexus/service/local/repositories/releases/archive/org/jboss/arquillian/graphene/graphene-webdriver-spi/2.0.0.Beta1/graphene-webdriver-spi-2.0.0.Beta1-javadoc.jar/!/index.html[SPI] and made them available online. You can bookmark those links since they won't change in upcoming stable Graphene releases!
 =:
 
-p(important). %A critical error with `Location` was found after the release of Beta1. See link:https://issues.jboss.org/browse/ARQGRA-373[ARQGRA-373] for more information. Expect a new release soon.%
+p(important). %A critical error with `Location` was found after the release of Beta1. See https://issues.jboss.org/browse/ARQGRA-373[ARQGRA-373] for more information. Expect a new release soon.%
 
 === Final is due soon!
 

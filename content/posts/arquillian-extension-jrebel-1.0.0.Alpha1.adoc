@@ -32,5 +32,5 @@ You may of course provide your own rebel.xml and add it to testable archive with
 
 === Further reading
 
-* link:http://blog.itcrowd.pl/2012/04/arquillian-meets-jrebel.html[Arquillian meets JRebel]
-* link:http://blog.itcrowd.pl/2013/11/arquillian-persistencerestjrebel.html[Arquillian Persistence+REST+JRebel]
+* https://blog.itcrowd.pl/2012/04/arquillian-meets-jrebel.html[Arquillian meets JRebel]
+* https://blog.itcrowd.pl/2013/11/arquillian-persistencerestjrebel.html[Arquillian Persistence+REST+JRebel]

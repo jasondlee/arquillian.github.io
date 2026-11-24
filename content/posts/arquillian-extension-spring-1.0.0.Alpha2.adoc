@@ -10,9 +10,9 @@ This release contain many improvements on the existing extension, but also some 
 
 h3(highlights). Some of the highlights in this release
 
-<i class="icon-star"></i> Warp Spring MVC Extension
-<i class="icon-star"></i> Spring Embedded Container
-<i class="icon-star"></i> Separated the integration capabilities
+icon:icon:fa-star[] Warp Spring MVC Extension
+icon:icon:fa-star[] Spring Embedded Container
+icon:icon:fa-star[] Separated the integration capabilities
 
 
 === Testing Spring MVC with Warp

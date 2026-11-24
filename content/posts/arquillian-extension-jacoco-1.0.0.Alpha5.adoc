@@ -9,13 +9,13 @@ tags: [announcement]
 ---
 h3(highlights). Some of the highlights in this release
 
-<i class="icon-star"></i> EclEmma Eclipse Plugin support
+icon:icon:fa-star[] EclEmma Eclipse Plugin support
 
 When you run your Arquillian tests via "Coverage As -> JUnit" in Eclipse, you'll now see the remote coverage data collected by the Arquillian Jacoco Extension right there alongside the client coverage data. In your IDE!
 
 It's no longer needed to go via Maven and view the html output. Maven is of course still supported.
 
-<i class="icon-star"></i> We added Include/Exclude filtering
+icon:icon:fa-star[] We added Include/Exclude filtering
 
 The default filer is *.class. But you might not want to record coverage data on all the external libraries in your deployment. By using Include and Exclude filters you can control what is recorded.
 
@@ -36,6 +36,6 @@ The default filer is *.class. But you might not want to record coverage data on 
 
 </arquillian>
 
-Thanks to link:https://github.com/lkrejci[Lukas Krejci] for the nice filtering support.
+Thanks to https://github.com/lkrejci[Lukas Krejci] for the nice filtering support.
 
 p(important). %*_Important change_*: Upgraded to Jacoco version 0.6.0.201210061924%

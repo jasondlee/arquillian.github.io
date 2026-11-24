@@ -46,7 +46,7 @@ Using the property
 In case you don’t define any property then Drone finds the latest version of the given binary and downloads this one. The binary (in case of Gecko webdriver) is cached at `$HOME/.arquillian/drone/firefox/latest_version/`.
 
 
-Some additional information and list of supported binaries and properties can be found in the link:http://arquillian.org/arquillian-extension-drone/#_automatic_download[Drone documentation]
+Some additional information and list of supported binaries and properties can be found in the https://arquillian.org/arquillian-extension-drone/#_automatic_download[Drone documentation]
 
 === Selenium Server
 

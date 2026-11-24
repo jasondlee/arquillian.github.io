@@ -8,7 +8,7 @@ tags: [announcement]
 ---
 === Highlights in this release
 
-- <i class="icon-star"></i> `ArquillianResource` URL for in-container tests :=
+- icon:icon:fa-star[] `ArquillianResource` URL for in-container tests :=
 
 You can now inject the base URL for any deployment by using the `ArquillianResource` injection point even in in-container tests.
 
@@ -40,7 +40,7 @@ public void shouldX(`ArquillianResource `OperatesOnDeployment("X") URL url) {
 When in-container URL injection happen a callback to the client is done to lookup the URL. A clalback has a little performance hit so it's only recommended to do this if really needed.
 =:
 
-- <i class="icon-star"></i> @ArquillianResource ServletContext for in-container tests :=
+- icon:icon:fa-star[] @ArquillianResource ServletContext for in-container tests :=
 
 The Servlet Protocol now expose the current `ServletContext` for a in-container test execution via the `ArquillianResource` injection point.
 
@@ -52,7 +52,7 @@ private ServletContext context;
 When running Arquillian with the Tomcat or Jetty embedded container adapters, then `ServletContext` injection is supported on the client side as well in the next release.
 =:
 
-- <i class="icon-star"></i> Support ENV variables to configure Arquillian :=
+- icon:icon:fa-star[] Support ENV variables to configure Arquillian :=
 
 We've opened up to allow to configure Arquillian via ENV variables following the same schema as for System Properties. The new configuration override order is as following:
 
@@ -64,7 +64,7 @@ We've opened up to allow to configure Arquillian via ENV variables following the
 Higher the number, higher the power.
 =:
 
-- <i class="icon-star"></i> Use secure communication when invoking in-container tests :=
+- icon:icon:fa-star[] Use secure communication when invoking in-container tests :=
 
 Have you ever seen invoking Arquillian tests over a public network as a risk? Then this is your lucky day! The ServletProtocolConfiguration has been changed to allow for `https` based communication with the target container.
 

@@ -8,11 +8,11 @@ tags: [announcement]
 ---
 Finally we stopped long lasting series of Alpha releases and we are proud of bringing version of Arquillian Cube 1.0.0 to you. Obviously Alpha versions where totally usable but now we feel confident that internal API is mature and stable. It's unlikely new versions will cause backward compatibilty issues.
 
-We have also started using link:http://semver.org/[Semantic Versioning] in Arquillian Cube. For this reason there is no `Arquillian Cube 1.0.0.Final` but simply `Arquillian Cube 1.0.0`.
+We have also started using https://semver.org/[Semantic Versioning] in Arquillian Cube. For this reason there is no `Arquillian Cube 1.0.0.Final` but simply `Arquillian Cube 1.0.0`.
 
 === What's new
 
-<i class="icon-star"></i> **OpenShift Client Resource Provider**
+icon:icon:fa-star[] **OpenShift Client Resource Provider**
 
 OpenShift test can be enriched with `OpenShiftClient` instance.
 

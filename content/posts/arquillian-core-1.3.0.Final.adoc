@@ -6,7 +6,7 @@ title: Arquillian Core 1 3 0 Final
 author: Arquillian Project
 tags: [announcement]
 ---
-<i class="icon-star"></i> **Deployment Archives using Java SPI**
+icon:icon:fa-star[] **Deployment Archives using Java SPI**
 
 Usually, you deploy into a container using `Deployment` annotation. But now you can implement your own strategy to generate deployable archive. For this purpose we created simplified Java SPI `org.jboss.arquillian.container.test.spi.client.deployment.AutomaticDeployment`.
 
@@ -32,7 +32,7 @@ public static Archive addDeploymentContent(Archive archive) {
 }
 ----
 
-<i class="icon-star"></i> **Test Observer**
+icon:icon:fa-star[] **Test Observer**
 
 The inner communication between Arquillian Core and other Arquillian extensions is based on the event machine. To get information about the event flow you can run your tests using the property `-Darquillian.debug=true`.
 

@@ -8,7 +8,7 @@ tags: [announcement]
 ---
 h3(highlight). First release of Smart Testing is here!
 
-It all started as a link:https://developer.jboss.org/wiki/JBossCommunityGoogleSummerOfCode2016Ideas#jive_content_id_Provide_test_scheduling_for_large_test_suites[Google Summer of Code] project last year with great ground work of our student link:https://github.com/dimchoSCR.[Dimcho Karpachev]
+It all started as a https://developer.jboss.org/wiki/JBossCommunityGoogleSummerOfCode2016Ideas#jive_content_id_Provide_test_scheduling_for_large_test_suites[Google Summer of Code] project last year with great ground work of our student https://github.com/dimchoSCR.[Dimcho Karpachev]
 
 Flash forward to this summer, after `222` commits, `69` pull requests merged and insane amount of CI builds we are super excited to announce a new addition to Arquillian Universe we've been working so vigorously on.
 
@@ -67,10 +67,10 @@ p(info). %For the CI environment, such as Jenkins, you can pass commit hashes us
 <code class="prettify">$ mvn verify -Dsmart.testing=affected -Dscm.range.head=GIT_COMMIT -Dscm.range.tail=GIT_PREVIOUS_COMMIT</code>
 This will optimize tests based on the changes between the current commit and the one against which the previous build was run.%
 
-p(info). %For more details head over to our link:http://arquillian.org/smart-testing/0.0.1/[documentation] backed by awesome link:http://asciidoctor.org/!%[Asciidoctor]
+p(info). %For more details head over to our https://arquillian.org/smart-testing/0.0.1/[documentation] backed by awesome https://asciidoctor.org/!%[Asciidoctor]
 
-We are very excited about **Smart Testing** but we need you to help us make it even more awesome. We spent tremendous amount of effort building it with the developer experience in mind, but without the community feedback we can only get that far. So give it a try today and link:http://discuss.arquillian.org/![tell us what you think] Maven is a first stop for us. Stay tuned! There's more to come!
+We are very excited about **Smart Testing** but we need you to help us make it even more awesome. We spent tremendous amount of effort building it with the developer experience in mind, but without the community feedback we can only get that far. So give it a try today and https://discuss.arquillian.org/![tell us what you think] Maven is a first stop for us. Stay tuned! There's more to come!
 
-Thanks to the link:https://github.com/arquillian/smart-testing/graphs/contributors[whole team] for making it happen! You are real heroes!
+Thanks to the https://github.com/arquillian/smart-testing/graphs/contributors[whole team] for making it happen! You are real heroes!
 
-Also big kudos to link:http://infinitest.github.io/[Infinitest] team for the inspiration! Give it a spin if you are Eclipse or IDEA user.
+Also big kudos to https://infinitest.github.io/[Infinitest] team for the inspiration! Give it a spin if you are Eclipse or IDEA user.

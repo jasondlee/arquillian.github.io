@@ -17,6 +17,6 @@ In this release we brought several improvements:
 
 * Updated extension to use latest version of Byteman as well as Arquillian Core.
 * Fixed an issue with `Submit` command when agent is already running.
-* Improved test suite using link:https://github.com/arquillian/arquillian-container-chameleon[Arquillian Chameleon] to test it against several different containers (such as different link:http://wildfly.org[WildFly] versions).
+* Improved test suite using https://github.com/arquillian/arquillian-container-chameleon[Arquillian Chameleon] to test it against several different containers (such as different https://wildfly.org[WildFly] versions).
 
-See the link:http://byteman.jboss.org/[Byteman Website] for more on how to write rules.
+See the https://byteman.jboss.org/[Byteman Website] for more on how to write rules.

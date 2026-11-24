@@ -10,8 +10,8 @@ The ShrinkWrap Resolver 2.2.0-beta-2 release contain new versions of Aether and 
 
 === Significant additions
 
-<i class="icon-star"></i> Upgraded to Aether 1.0.0.v20140518
+icon:icon:fa-star[] Upgraded to Aether 1.0.0.v20140518
 
-<i class="icon-star"></i> Upgraded to Maven 3.2.5
+icon:icon:fa-star[] Upgraded to Maven 3.2.5
 
 We hope that you'll enjoy our new release and look forward to hear your feedback on the link:#{site.project_space}.[community forums]

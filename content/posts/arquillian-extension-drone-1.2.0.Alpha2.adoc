@@ -12,7 +12,7 @@ image::/images/blog/drone_400.png[] We've please to announce Drone 1.2.0.Alpha2.
 
 h3(highlights). Significant changes since 1.2.0.Alpha1
 
-- <i class="icon-star"></i> Support for PhantomJS :=
+- icon:icon:fa-star[] Support for PhantomJS :=
 PhantomJS allow you to run headless tests on a real browser. And Drone supports it out of the box.
 
 arquillian.xml
@@ -24,11 +24,11 @@ arquillian.xml
     <property name="phantomjs.binary.path">/path/to/phantomjs.binary</property>
 </extension> =:
 ----
-- <i class="icon-star"></i> Automatic Augmentation :=
+- icon:icon:fa-star[] Automatic Augmentation :=
 RemoteWebDriver instances are now automatically augmented.
 =:
 
-- <i class="icon-star"></i> Discarding cookies for reusable browsers :=
+- icon:icon:fa-star[] Discarding cookies for reusable browsers :=
 You can now use reusable browser while ensuring cooking from previous test runs do not affect current test run. The default behavior is to delete the cookies. If you want to preserve previous behavior, you can use the `reuseCookies` configuration option.
 
 arquillian.xml

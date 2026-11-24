@@ -8,13 +8,13 @@ link: /blog/2012/11/05/hack_idea_integrate_thucydides_and_arquillian/
 ---
 Imagine being able to organize and structure your Arquillian tests as human-readable _specifications by example_ that describe at a high-level how the application should work, then being able to present illustrated documentation generated from a test run that gives all parties an account of the features under development and tracks feature sign-off through automation of the acceptance criteria.
 
-This goal can be achieved by link:http://www.thucydides.info[Thucydides] and link:http://arquillian.org[Arquillian] joining forces. Acceptance tests will not only be agile and illustrated, but fully automated. With a link:https://github.com/VineetReynolds/thucydides-arquillian-example[proof of concept] in hand, we plan to advance this combination, including substituting Arquillian Drone to manage WebDriver, at the link:http://lanyrd.com/2012/devoxx/syzdq.[Devoxx 2012 Hackergarten]
+This goal can be achieved by https://www.thucydides.info[Thucydides] and https://arquillian.org[Arquillian] joining forces. Acceptance tests will not only be agile and illustrated, but fully automated. With a https://github.com/VineetReynolds/thucydides-arquillian-example[proof of concept] in hand, we plan to advance this combination, including substituting Arquillian Drone to manage WebDriver, at the https://lanyrd.com/2012/devoxx/syzdq.[Devoxx 2012 Hackergarten]
 
 === Introducing the candidates
 
 ==== What is Thucydides?
 
-image::/images/blog/thucydides-logo.png[] Thucydides is a testing tool that encourages developers write more flexible and reusable end-to-end acceptance tests. In the style of link:http://www.javaworld.com/javaworld/jw-08-2011/110823-atdd-for-web-apps.html,[Acceptance Test-Driven Development (ATDD)] Thucydides introduces a narrative for tests that describes the high-level requirements and automates the acceptance criteria using the tests. Developers then iterate using a test-driven approach to complete the requirements (i.e., stories), as depicted in the diagram below.
+image::/images/blog/thucydides-logo.png[] Thucydides is a testing tool that encourages developers write more flexible and reusable end-to-end acceptance tests. In the style of https://www.javaworld.com/javaworld/jw-08-2011/110823-atdd-for-web-apps.html,[Acceptance Test-Driven Development (ATDD)] Thucydides introduces a narrative for tests that describes the high-level requirements and automates the acceptance criteria using the tests. Developers then iterate using a test-driven approach to complete the requirements (i.e., stories), as depicted in the diagram below.
 
 image::/images/blog/thucydides-workflow.png[]
 
@@ -34,7 +34,7 @@ Arquillian Drone is an extension to Arquillian that manages the lifecycle of bro
 
 ==== Arquillian and Thucydides as yin and yang
 
-While Thucydides handles automation of the browser--via the link:http://seleniumhq.org/docs/03_webdriver.html[WebDriver] library--it does not handle deploying the application being tested, nor does it manage the lifecycle of the container to which the application is deployed. In other words, it doesn't automate _everything_. That's where Arquillian steps in.
+While Thucydides handles automation of the browser--via the https://seleniumhq.org/docs/03_webdriver.html[WebDriver] library--it does not handle deploying the application being tested, nor does it manage the lifecycle of the container to which the application is deployed. In other words, it doesn't automate _everything_. That's where Arquillian steps in.
 
 Thucydides brings the ATDD methodology and rich test reports to Arquillian, both new features to the Arquillian ecosystem. Arquillian complements Thucydides by managing the lifecycle of the container and deploying the application (as a whole or micro-deployment) to it. These services would otherwise need to be handled by the build when using Thucydides alone.
 
@@ -76,7 +76,7 @@ Organize and structure acceptance tests, associate tests with the user stories o
 ____
 === Hacking on the integration
 
-We plan to hack on this idea during the Hackergarten at Devoxx 2012. Keep in mind there is a link:https://github.com/VineetReynolds/thucydides-arquillian-example[proof of concept] we can reference as a starting point, described later in this section.
+We plan to hack on this idea during the Hackergarten at Devoxx 2012. Keep in mind there is a https://github.com/VineetReynolds/thucydides-arquillian-example[proof of concept] we can reference as a starting point, described later in this section.
 
 John Smart, the author of Thucydides, has offered to host the integration in the Thucydides code base, which is fantastic.
 
@@ -86,30 +86,30 @@ We are going to use the free Hackergarten day at Devoxx 2012 as an opportunity t
 
 * When: Tue 13th November 2012, 09:30 - 16:30
 * Where: Hackergarten at Devoxx 2012 (Metropolis, Antwerpen, Belgium)
-* Conference URL: link:http://devoxx.com[http://devoxx.com]
-* Hashtag: link:https://twitter.com/search/%23hackdevoxx[#hackdevoxx] and link:https://twitter.com/search/%23arquillian[#arquillian]
-* Lanyrd: link:http://lanyrd.com/2012/devoxx/syzdq[http://lanyrd.com/2012/devoxx/syzdq]
-* RSVP: link:https://plus.google.com/events/cukalsoit15mrhsokig3b02j8mk[Google+ Event: Arquillian Hands-On Coding at Devoxx 2012 Hackergarten]
+* Conference URL: https://devoxx.com[http://devoxx.com]
+* Hashtag: https://twitter.com/search/%23hackdevoxx[#hackdevoxx] and https://twitter.com/search/%23arquillian[#arquillian]
+* Lanyrd: https://lanyrd.com/2012/devoxx/syzdq[http://lanyrd.com/2012/devoxx/syzdq]
+* RSVP: https://plus.google.com/events/cukalsoit15mrhsokig3b02j8mk[Google+ Event: Arquillian Hands-On Coding at Devoxx 2012 Hackergarten]
 * IRC: ##{site.irc_channel} on Freenode
 
 We'll also be hacking throughout the week, either at the long white "hacking" tables on the second floor of the venue or after hours at a bar. Of course, anyone is welcome to hack on this idea at anytime from anywhere. This is open source!
 
 ==== Who will be there hacking?
 
-* link:https://github.com/wakaleo[John Ferguson Smart] (Thucydides Lead)
-* link:http://github.com/aslakknutsen[Aslak Knutsen] (Arquillian Lead)
-* link:https://github.com/bartoszmajsak[Bartosz Majsak] (Arquillian team member, author of Beer Advisor)
-* link:https://github.com/mojavelinux[Dan Allen] (Arquillian team member)
-* link:https://github.com/jpapousek[Jan Papoušek] (Arquillian Drone contributor)
-* link:https://github.com/lordofthejars[Alex Soto] (NoSQLUnit Lead, testing advocate)
+* https://github.com/wakaleo[John Ferguson Smart] (Thucydides Lead)
+* https://github.com/aslakknutsen[Aslak Knutsen] (Arquillian Lead)
+* https://github.com/bartoszmajsak[Bartosz Majsak] (Arquillian team member, author of Beer Advisor)
+* https://github.com/mojavelinux[Dan Allen] (Arquillian team member)
+* https://github.com/jpapousek[Jan Papoušek] (Arquillian Drone contributor)
+* https://github.com/lordofthejars[Alex Soto] (NoSQLUnit Lead, testing advocate)
 
-link:https://github.com/kpiwko[Karel Piwko] (Arquillian Drone Lead) and link:https://github.com/VineetReynolds[Vineet Reynolds] (Arquillian Core and Thucydides integration) will be participating, time permitting, from afar. Feel free to reach out to them on IRC or the forums.
+https://github.com/kpiwko[Karel Piwko] (Arquillian Drone Lead) and https://github.com/VineetReynolds[Vineet Reynolds] (Arquillian Core and Thucydides integration) will be participating, time permitting, from afar. Feel free to reach out to them on IRC or the forums.
 
 ==== What we want to achieve
 
 The following two tests are proposed milestones we want to achieve during the hack. They contrast what integration looks like without Drone to the integration with Drone. Thinking through these scenarios helps reveal integartion points that need to be exposed or refined.
 
-p(info). %The tests in this section apply to the link:https://github.com/bartoszmajsak/Beer-Advisor[Beer Advisor] sample application.%
+p(info). %The tests in this section apply to the https://github.com/bartoszmajsak/Beer-Advisor[Beer Advisor] sample application.%
 
 *Sample test without Drone integration*
 
@@ -223,20 +223,20 @@ Any Arquillian Drone extensions, such as Graphene, that are loaded should also w
 
 ==== Sample code to use for exploring the integration
 
-* link:https://github.com/bartoszmajsak/Beer-Advisor[Beer Advisor] by Bartosz Majsak
-* link:https://github.com/VineetReynolds/thucydides-arquillian-example[Currency Exchange] by Vineet Reynolds
+* https://github.com/bartoszmajsak/Beer-Advisor[Beer Advisor] by Bartosz Majsak
+* https://github.com/VineetReynolds/thucydides-arquillian-example[Currency Exchange] by Vineet Reynolds
 
 ==== Prior work
 
-Vineet Reynolds has been experimenting with link:https://github.com/VineetReynolds/thucydides-arquillian-example/.[an integration between Thucydides and Arquillian Core] Vineet's integration code uses a Thucydides link:https://github.com/VineetReynolds/thucydides-arquillian-example/blob/master/src/test/java/com/mycompany/listeners/ArquillianListener.java[StepListener implementation] to weave the Arquillian lifecycle into the test. Tests are run using the Thucydides testrunner, while Arquillian manages the container lifecycle and performs the deployment of archives defined in the tests. The integration does not incorporate Arquillian Drone, opting to leave management of WebDriver up to Thucydides.
+Vineet Reynolds has been experimenting with https://github.com/VineetReynolds/thucydides-arquillian-example/.[an integration between Thucydides and Arquillian Core] Vineet's integration code uses a Thucydides https://github.com/VineetReynolds/thucydides-arquillian-example/blob/master/src/test/java/com/mycompany/listeners/ArquillianListener.java[StepListener implementation] to weave the Arquillian lifecycle into the test. Tests are run using the Thucydides testrunner, while Arquillian manages the container lifecycle and performs the deployment of archives defined in the tests. The integration does not incorporate Arquillian Drone, opting to leave management of WebDriver up to Thucydides.
 
-Aslak and Bartosz improved upon the integration and incorporated it into the link:https://github.com/bartoszmajsak/Beer-Advisor[Beer Advisor sample app] for their JavaZone talk in September 2012. They introduced a link:https://github.com/bartoszmajsak/Beer-Advisor/blob/master/thucydides-tests/src/test/java/org/arquillian/example/thucydides/ArquillianEnricher.java[JUnit Rule] that activates the Arquillian services that run before and after each test method, such as test enrichment. A JUnit Rule is currently necessary due to insufficient hooks in Thucydides, but it gets the job done. Eventually we want to phase out the JUnit Rule because it exposes integration plumbing in the test.
+Aslak and Bartosz improved upon the integration and incorporated it into the https://github.com/bartoszmajsak/Beer-Advisor[Beer Advisor sample app] for their JavaZone talk in September 2012. They introduced a https://github.com/bartoszmajsak/Beer-Advisor/blob/master/thucydides-tests/src/test/java/org/arquillian/example/thucydides/ArquillianEnricher.java[JUnit Rule] that activates the Arquillian services that run before and after each test method, such as test enrichment. A JUnit Rule is currently necessary due to insufficient hooks in Thucydides, but it gets the job done. Eventually we want to phase out the JUnit Rule because it exposes integration plumbing in the test.
 
 ==== Engineering challenges
 
 *Challenge #1: Unified test runner*
 
-Thucydides needs a startup API that isn't coupled with JUnit so that Arquillian is able to perform the startup in an extension. At the moment there is a lot of setup code in the link:https://github.com/thucydides-webtests/thucydides/blob/master/thucydides-junit/src/main/java/net/thucydides/junit/runners/ThucydidesRunner.java[ThucydidesRunner] to reproduce. The alternative is that Thucydides provides enough hooks in its link:https://github.com/thucydides-webtests/thucydides/blob/master/thucydides-core/src/main/java/net/thucydides/core/steps/StepEventBus.java[StepEventBus] for Arquillian to hook its own startup into the Thucydides lifecycle. In the integration prototype, a JUnit rule is used to activate Arquillian in a Thucydides test, but this is not the most elegant approach.
+Thucydides needs a startup API that isn't coupled with JUnit so that Arquillian is able to perform the startup in an extension. At the moment there is a lot of setup code in the https://github.com/thucydides-webtests/thucydides/blob/master/thucydides-junit/src/main/java/net/thucydides/junit/runners/ThucydidesRunner.java[ThucydidesRunner] to reproduce. The alternative is that Thucydides provides enough hooks in its https://github.com/thucydides-webtests/thucydides/blob/master/thucydides-core/src/main/java/net/thucydides/core/steps/StepEventBus.java[StepEventBus] for Arquillian to hook its own startup into the Thucydides lifecycle. In the integration prototype, a JUnit rule is used to activate Arquillian in a Thucydides test, but this is not the most elegant approach.
 
 Ideally, the `RunWith(Arquillian.class)` annotation should be enough for Arquillian to drive Thucydides if Arquillian detects Thucydides is also in use (e.g., the `Story` annotation is present on the test class). This is the preferred approach since it simplifies the experience for the user across the test suite (a single `RunWith` for all integration tests) and it may make the integration more compatible with extensions since Arquillian has a more sophisticated event bus.
 
@@ -252,10 +252,10 @@ Karel Piwko mentioned that Drone needs a better SPI for improved integration wit
 
 === Resources
 
-* Thucydides: link:http://thucydides.info[project page] - link:http://thucydides.info/docs/thucydides[reference guide] - link:http://wakaleo.com/thucydides-javadoc[API documentation]
-* link:http://www.javaworld.com/javaworld/jw-08-2011/110823-atdd-for-web-apps.html[Acceptance test-driven development for web applications] by John Smart (JavaWorld)
-* link:http://www.javaworld.com/javaworld/jw-10-2011/111018-thucydides-for-atdd.html[Selenium 2 and Thucydides for ATDD] by John Smart (JavaWorld)
-* link:http://vimeo.com/49484334[Real Agile: How Real Tests Lead to Real Progress] by Aslak Knutsen and Bartosz Majsak (JavaZone 2012)
-* link:http://www.youtube.com/watch?v=Xxpk2YGa6Do[How to test enterprise applications] by Alex Soto (LinuxTag 2012)
-* link:https://github.com/VineetReynolds/thucydides-arquillian-example[Prototype of Arquillian and Thucydides integration] by Vineet Reynolds
-* link:https://community.jboss.org/message/772475[Arquillian Thucydides integration discussion post]
+* Thucydides: https://thucydides.info[project page] - https://thucydides.info/docs/thucydides[reference guide] - https://wakaleo.com/thucydides-javadoc[API documentation]
+* https://www.javaworld.com/javaworld/jw-08-2011/110823-atdd-for-web-apps.html[Acceptance test-driven development for web applications] by John Smart (JavaWorld)
+* https://www.javaworld.com/javaworld/jw-10-2011/111018-thucydides-for-atdd.html[Selenium 2 and Thucydides for ATDD] by John Smart (JavaWorld)
+* https://vimeo.com/49484334[Real Agile: How Real Tests Lead to Real Progress] by Aslak Knutsen and Bartosz Majsak (JavaZone 2012)
+* https://www.youtube.com/watch?v=Xxpk2YGa6Do[How to test enterprise applications] by Alex Soto (LinuxTag 2012)
+* https://github.com/VineetReynolds/thucydides-arquillian-example[Prototype of Arquillian and Thucydides integration] by Vineet Reynolds
+* https://community.jboss.org/message/772475[Arquillian Thucydides integration discussion post]

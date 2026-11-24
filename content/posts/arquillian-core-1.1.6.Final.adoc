@@ -8,13 +8,13 @@ tags: [announcement]
 ---
 === Highlights in this release
 
-- <i class="icon-star"></i> Support for JUnit 4.12+ :=
+- icon:icon:fa-star[] Support for JUnit 4.12+ :=
 
 JUnit had some internal changes that effected the Arquillian integration in 4.12. These changes should now be taken into account and JUnit 4.12+ should be working again.
 
 =:
 
-- <i class="icon-star"></i> Exposure of some hidden exceptions :=
+- icon:icon:fa-star[] Exposure of some hidden exceptions :=
 
 1.1.5.Final had a few exception cases where the original exception would be masked.
 
@@ -25,13 +25,13 @@ These issues should now be addressed.
 
 =:
 
-- <i class="icon-star"></i> Support for running Arquillian in a Security manager :=
+- icon:icon:fa-star[] Support for running Arquillian in a Security manager :=
 
 A few fixes should allow you to run Arquillian in container when the container is under a securitry manager.
 
 =:
 
-- <i class="icon-star"></i> Upgraded to latest ShrinkWrap Resolver|Descriptors :=
+- icon:icon:fa-star[] Upgraded to latest ShrinkWrap Resolver|Descriptors :=
 
 We did a minor component upgrade to the latest link:/modules/resolver-shrinkwrap/[ShrinkWrap Resolver] version link:/blog/2014/05/28/resolver-2-1-1/[2.1.1] and link:/modules/descriptors-shrinkwrap/[ShrinkWrap Descriptors] version link:/blog/2014/04/05/descriptors-2-0-0-alpha-6/[2.0.0-alpha-6]
 
@@ -39,7 +39,7 @@ The new ShrinkWrap Descriptors release come with support for the JavaEE 7 Descri
 
 =:
 
-- <i class="icon-star"></i> SPI for skipping execution of single tests :=
+- icon:icon:fa-star[] SPI for skipping execution of single tests :=
 
 A new SPI has arrived! With this SPI you can choose to programatically mark a Test method as skipped.
 

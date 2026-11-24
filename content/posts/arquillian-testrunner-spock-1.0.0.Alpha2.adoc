@@ -8,7 +8,7 @@ tags: [announcement]
 ---
 === Some of the Highlights
 
-This minor release of the intergalactic cooperation between link:http://code.google.com/p/spock/[Spock] and Arquillian comes with the following updates:
+This minor release of the intergalactic cooperation between https://code.google.com/p/spock/[Spock] and Arquillian comes with the following updates:
 
 * Update to the latest stable version of Spock - 0.6
 * Update Arquillian Core to 1.0.1.Final

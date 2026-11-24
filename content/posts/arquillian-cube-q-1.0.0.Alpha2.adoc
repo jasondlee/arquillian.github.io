@@ -6,9 +6,9 @@ link: /blog/2016/10/13/arquillian-cube-q-1-0-0-Alpha2/
 title: Arquillian Cube Q 1 0 0 Alpha2
 tags: [announcement]
 ---
-This release of Arquillian Cube Q contains one new, but important feature - ability to add randomness on selected toxics values using mathematical distributions. Currently link:https://en.wikipedia.org/wiki/Uniform_distribution_(continuous)[uniform distribution] and link:https://en.wikipedia.org/wiki/Log-normal_distribution[log-normal distribution] are supported.
+This release of Arquillian Cube Q contains one new, but important feature - ability to add randomness on selected toxics values using mathematical distributions. Currently https://en.wikipedia.org/wiki/Uniform_distribution_(continuous)[uniform distribution] and https://en.wikipedia.org/wiki/Log-normal_distribution[log-normal distribution] are supported.
 
-<i class="icon-star"></i> Example using Log Normal distribution
+icon:icon:fa-star[] Example using Log Normal distribution
 
 [source]
 ----

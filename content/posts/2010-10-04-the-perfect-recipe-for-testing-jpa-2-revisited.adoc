@@ -6,11 +6,11 @@ author: mojavelinux
 tags: [ jpa, jbossas, glassfish, examples, cdi ]
 link: /blog/2010/10/04/the-perfect-recipe-for-testing-jpa-2-revisited/
 ---
-!(graphic){float: right; margin-left: 1em; margin-top: -10px;}/images/blog/arquillian_icon_jpa.png! A while ago, link:http://blogs.oracle.com/arungupta[Arun Gupta] proposed a recipe for testing JPA 2 (JPQL & Criteria) using Embedded GlassFish in one of his notable Tips of The Day (link:http://blogs.sun.com/arungupta/entry/totd_133_jpa2_jpql_criteria).[TOTD #133] Embedded containers such as GlassFish certainly make testing Java EE APIs achievable. But I want to challenge Arun's conclusion that using Embedded GlassFish programmatically is the _perfect_ recipe for testing.
+!(graphic){float: right; margin-left: 1em; margin-top: -10px;}/images/blog/arquillian_icon_jpa.png! A while ago, https://blogs.oracle.com/arungupta[Arun Gupta] proposed a recipe for testing JPA 2 (JPQL & Criteria) using Embedded GlassFish in one of his notable Tips of The Day (https://blogs.sun.com/arungupta/entry/totd_133_jpa2_jpql_criteria).[TOTD #133] Embedded containers such as GlassFish certainly make testing Java EE APIs achievable. But I want to challenge Arun's conclusion that using Embedded GlassFish programmatically is the _perfect_ recipe for testing.
 
 In this entry, I'll show that the test can be further simplified. By throwing the complexity of managing the container over the wall, you can focus solely on the task at hand, testing (and experimenting with) JPA 2. Not only does the test get simpler, it also becomes portable, so you are not locked into running it on Embedded GlassFish. Any compliant Java EE container, such as JBoss AS, or even a standalone JPA runtime will do. That's a lot of flexibility.
 
-_The secret ingredient:_ link:http://arquillian.org[Arquillian]
+_The secret ingredient:_ https://arquillian.org[Arquillian]
 
 As in Arun's TOTD, our test will:
 
@@ -29,7 +29,7 @@ The test persists 3 sample entries to the database and then retrieves them using
 * query the database using JPQL
 * query the database using Criteria API
 
-The entire source code is available in the link:http://github.com/arquillian/arquillian-examples/tree/master/jpa2[Arquillian examples project] on github.  All you need to see the action is run "mvn test" (and a hint of patience to wait for Maven to download the dependencies).
+The entire source code is available in the https://github.com/arquillian/arquillian-examples/tree/master/jpa2[Arquillian examples project] on github.  All you need to see the action is run "mvn test" (and a hint of patience to wait for Maven to download the dependencies).
 
 To get you acclimated, here's the directory structure of the project.
 
@@ -117,7 +117,7 @@ The primary key is defined using the `Id` annotation on the field. Additional co
 
 We are also using standard Bean Validation annotations to enforce constraints. Here, a title must be provided and it must be between 3 and 50 characters long. That would make a good test.
 
-Let's create a new JUnit 4 Arquillian test case, `GamePersistenceTestCase`, and prepare it to test our JPA operations. We'll leverage link:http://docs.jboss.org/cdi/spec/1.0/html[CDI (JSR-299)] to supply us with the resources we need via dependency injection. (We'll look at an alternative way to accomplish this using a utility EJB in a follow-up post).
+Let's create a new JUnit 4 Arquillian test case, `GamePersistenceTestCase`, and prepare it to test our JPA operations. We'll leverage https://docs.jboss.org/cdi/spec/1.0/html[CDI (JSR-299)] to supply us with the resources we need via dependency injection. (We'll look at an alternative way to accomplish this using a utility EJB in a follow-up post).
 
 src/test/java/com/acme/jpa/test/GamePersistenceTestCase.java
 
@@ -153,7 +153,7 @@ Let's work from top to bottom to understand what's going on here before we get t
 - @RunWith(Arquillian.class) := Tells JUnit to delegate execution of the test to the Arquillian runner.  This allows Arquillian to infuse your test with a component model, which consists of container lifecycle management and dependency injection, among other enhancements. Notice that you are not required to extend a base class, so that's left open to your own design.
 - @Deployment method := Produces a "micro deployment" archive using the ShrinkWrap API.  Arquillian deploys this archive, along with the test case and some additional infrastructure, to the container. The test then executes as a component within this mini application. The contents of this archive are the tests isolated little world.
 - GAME_TITLES constant := The sample test data
-- PersistenceContext EntityManager := Injects the persistence context (`EntityManager`) directly into the test, just as though the test were a link:http://download.oracle.com/javaee/6/api/javax/annotation/ManagedBean.html.[managed bean]
+- PersistenceContext EntityManager := Injects the persistence context (`EntityManager`) directly into the test, just as though the test were a https://download.oracle.com/javaee/6/api/javax/annotation/ManagedBean.html.[managed bean]
 - @Inject UserTransaction := Injects a JTA transaction directly into the test, a service provided to the managed bean by CDI (JSR-299).
 Let's add a helper method that enters the sample records into the database:
 
@@ -348,7 +348,7 @@ All that's left is to setup the Maven build to execute the test. To get this cod
     </plugins>
 </build>
 ----
-You also need to configure Maven to run the JPA 2 annotation processor, which I describe in link:http://in.relation.to/Bloggers/AMoreConciseWayToGenerateTheJPA2MetamodelInMaven.[another blog entry]
+You also need to configure Maven to run the JPA 2 annotation processor, which I describe in https://in.relation.to/Bloggers/AMoreConciseWayToGenerateTheJPA2MetamodelInMaven.[another blog entry]
 
 We're going to separate out the target containers using Maven profiles. All of the profiles will share a common set of dependencies:
 
@@ -521,4 +521,4 @@ Here's the kicker. You can run this test into your IDE! Just import the project,
 
 _While it may have seemed like a lot of preparation, recognize that we left no stone unturned. To remind you of the benefits, just look back at how simple the test case is. And remind yourself it's not bound to any particular Java EE 6 container or JPA 2 implementation._
 
-_Stay tuned for other combinations, such as OpenEJB 3.2 Embedded with OpenJPA 2. So far I've figured out link:http://community.jboss.org/message/564696#564696[how to test JPA 1.x applications] using OpenEJB 3.1 with OpenJPA, Hibernate and EclipseLink._
+_Stay tuned for other combinations, such as OpenEJB 3.2 Embedded with OpenJPA 2. So far I've figured out https://community.jboss.org/message/564696#564696[how to test JPA 1.x applications] using OpenEJB 3.1 with OpenJPA, Hibernate and EclipseLink._

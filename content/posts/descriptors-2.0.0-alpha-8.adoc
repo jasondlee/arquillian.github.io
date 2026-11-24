@@ -9,7 +9,7 @@ tags: [announcement]
 ---
 === Highlights in this release
 
-- <i class="icon-star"></i> Support for JBossAS/WildFly module.xml :=
+- icon:icon:fa-star[] Support for JBossAS/WildFly module.xml :=
 
 You can now programmatically create `module.xml` descriptors using the following API:
 
@@ -39,7 +39,7 @@ ModuleAbsentDescriptor module = Descriptors.create(ModuleAbsentDescriptor.class)
 These descriptors can be found in the `shrinkwrap-descriptors-api-jboss` module.
 =:
 
-- <i class="icon-star"></i> Support for JBossAS/WildFly jboss-deployment-structure.xml :=
+- icon:icon:fa-star[] Support for JBossAS/WildFly jboss-deployment-structure.xml :=
 
 And specially configure the deployment structure of your deployment via the `jboss-deployment-structure.xml` descriptor:
 

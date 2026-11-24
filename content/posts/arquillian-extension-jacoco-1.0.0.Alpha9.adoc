@@ -9,7 +9,7 @@ tags: [announcement]
 ---
 h3(highlights). Highlights in this release
 
-<i class="icon-star"></i> Filtering improvements
+icon:icon:fa-star[] Filtering improvements
 
 We have fixed and extended filtering capabilities in JaCoCo extension. If you don't specify any `includes` nor `excludes` JaCoCo will try to instrument every single class it can find on the classpath. This is not only time consuming but might lead to some issues.
 

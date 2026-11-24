@@ -12,13 +12,13 @@ I would like to thank Jakub Kurlenda and John Ament for helping with this releas
 
 h3(highlights). Some of the highlights in this release
 
-<i class="icon-star"></i> Managing the Spring's ApplicationContext lifecycle
+icon:icon:fa-star[] Managing the Spring's ApplicationContext lifecycle
 
-<i class="icon-star"></i> New ways of configuring Spring's context
+icon:icon:fa-star[] New ways of configuring Spring's context
 
-<i class="icon-star"></i> Warp Spring extension
+icon:icon:fa-star[] Warp Spring extension
 
-<i class="icon-star"></i> Deployer new functionality
+icon:icon:fa-star[] Deployer new functionality
 
 === Managing the Spring's ApplicationContext lifecycle
 

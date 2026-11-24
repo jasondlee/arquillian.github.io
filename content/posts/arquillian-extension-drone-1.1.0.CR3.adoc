@@ -12,7 +12,7 @@ We dropped the capability configuration support as you know it from CR1 and CR2 
 
 h3(highlights). Some of the highlights in this release
 
-<i class="icon-star"></i> Direct capability mapping. Think of any WebDriver capability, such as `opera.no_restart` or `acceptSSLCerts`, you can now specify them directly in `arquillian.xml`:
+icon:icon:fa-star[] Direct capability mapping. Think of any WebDriver capability, such as `opera.no_restart` or `acceptSSLCerts`, you can now specify them directly in `arquillian.xml`:
 
 arquillian.xml
 
@@ -24,7 +24,7 @@ arquillian.xml
     <property name="acceptSSLCerts">false</property>
 </extension>
 ----
-<i class="icon-star"></i> Deprecated Arquillian Drone system properties configuration in favor of the system properties configuration provided by Arquillian Core. The old style of system properties still work, but using them will produce warnings in the log and will be removed completely in a later version.
+icon:icon:fa-star[] Deprecated Arquillian Drone system properties configuration in favor of the system properties configuration provided by Arquillian Core. The old style of system properties still work, but using them will produce warnings in the log and will be removed completely in a later version.
 
 In the previous `arquilian.xml` snippet, `browserCapabilities` would map to `arquillian.webdriver.browser.capabilities`. The correct way to override this property is now `arq.extension.webdriver.browserCapabilities`. With the new properties handling you can also provide the properties in a file by spcifying the file name in the `arquillian.properties` system property.
 

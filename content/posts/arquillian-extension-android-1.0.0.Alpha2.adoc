@@ -10,7 +10,7 @@ Arquillian Android Extension has reached the Alpha2 milestone. This is a bugfix 
 
 h3(highlights). Significant changes in 1.0.0.Alpha2
 
-- <i class="icon-star"></i> Ability to specify ABI :=
+- icon:icon:fa-star[] Ability to specify ABI :=
 Since Android 4 the SDK allows to define multiple ABI types for the emulator. We now honor this property and fail fast if multiple ABIs are available during creation of the emulator.
 
 arquillian.xml
@@ -21,7 +21,7 @@ arquillian.xml
    <property name="abi">armeabi-v7a</property>
 </extension> =:
 ----
-- <i class="icon-star"></i> Ability to inject Android Driver instance into the test :=
+- icon:icon:fa-star[] Ability to inject Android Driver instance into the test :=
 You now have limited control of the device from the test itself.
 
 AndroidApkInstallationTestCase.java

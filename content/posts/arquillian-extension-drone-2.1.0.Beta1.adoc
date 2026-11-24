@@ -30,4 +30,4 @@ In this first Beta release, we finally finished the automatic download feature o
 * Name of the sub-directory (withing `$HOME/.arquillian/drone/`) the binaries are cached in:
 `phantomjs`
 
-For more information about the automatic download feature, read the link:http://arquillian.org/arquillian-extension-drone/#_automatic_download[documentation]
+For more information about the automatic download feature, read the https://arquillian.org/arquillian-extension-drone/#_automatic_download[documentation]

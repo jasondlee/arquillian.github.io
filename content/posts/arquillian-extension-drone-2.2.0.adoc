@@ -11,12 +11,12 @@ image::/images/blog/drone_400.png[]
 Apart from several fixes this release brings two improvements:
 
 
-==== <i class="icon-star"></i> Property for skipping creation of @Drone instances
+==== icon:icon:fa-star[] Property for skipping creation of @Drone instances
 
 We introduced a system property `arquillian.drone.skip.creation`. If you set the property to `true` then Drone skips the creation/injection of *`Drone* instances. This property is checked in a *`Before* phase, so you can modify the property during the test execution.
 
 
-==== <i class="icon-star"></i>  ChromeHeadless browser property
+==== icon:icon:fa-star[]  ChromeHeadless browser property
 
 Since Chrome 59 it is possible to use headless mode. To do it in Drone, it was necessary to set `chromeArguments` to `--headless`:
 

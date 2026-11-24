@@ -8,10 +8,10 @@ tags: [announcement]
 ---
 === Highlighted Features
 
-- <i class="icon-star"></i> Shrinkwrap Archive type for portlets :=
+- icon:icon:fa-star[] Shrinkwrap Archive type for portlets :=
 We now have `PortletArchive` for creating Shrinkwrap archives for portlets. (link:#portlet-archive)[read more] =:
 
-- <i class="icon-star"></i> Helpers for creating portlet.xml :=
+- icon:icon:fa-star[] Helpers for creating portlet.xml :=
 Within `PortletArchive` there are some simple helpers for creating the contents of portlet.xml. (link:#portlet-descriptor-helper)[read more] =:
 
 h3(#portlet-archive). Shrinkwrap Archive type for portlets
@@ -34,6 +34,6 @@ And adding a portlet for JSF is:
 Shrinkwrap.create(PortletArchive.class)
 	.createFacesPortlet("portletName", "Portlet Title", "index.xhtml");
 ----
-For examples on how to use these extensions with their respective portal containers, you can take a look at the link:https://github.com/portletbridge/portletbridge/tree/master/core/impl/src/test/integration/org/jboss/portletbridge/it[testsuite] of Portlet Bridge.
+For examples on how to use these extensions with their respective portal containers, you can take a look at the https://github.com/portletbridge/portletbridge/tree/master/core/impl/src/test/integration/org/jboss/portletbridge/it[testsuite] of Portlet Bridge.
 
 We look forward to hearing your feedback about this release in the link:#{site.project_space}![community forums]

@@ -8,13 +8,13 @@ link: /blog/2012/03/29/arquillian-project-bridge/
 ---
 === The short version
 
-Arquillian now has link:/guides![guides] If you want to know how to get started with Arquillian, head over to link:http://arquillian.org[arquillian.org] to check them out...in one of 8 languages! If you want to make them better, fork the link:https://github.com/arquillian/arquillian.github.com[website project] and get involved.
+Arquillian now has link:/guides![guides] If you want to know how to get started with Arquillian, head over to https://arquillian.org[arquillian.org] to check them out...in one of 8 languages! If you want to make them better, fork the https://github.com/arquillian/arquillian.github.com[website project] and get involved.
 
 === The slightly longer version
 
 When I thought of how to present arquillian.org, naturally images of alien spacecraft came to mind. These days, there's a lot of activity flowing in an out of the Arquillian mothership. To manage and make sense of all that information, we were in need of a central view of everything. In other words, we needed to get to "the bridge" of the ship. From there we can monitor activity, publish the lastest information, collect and exchange ideas and decide which actions to take.
 
-Well, we've made it, finally. Welcome to link:http://arquillian.org.[arquillian.org] As Bob McWhirter likes to say, "You're soaking in it."
+Well, we've made it, finally. Welcome to https://arquillian.org.[arquillian.org] As Bob McWhirter likes to say, "You're soaking in it."
 
 === The full story
 
@@ -38,7 +38,7 @@ Over the past several weeks, I've been working with Sarah and Aslak (with blood,
 
 ==== A new beginning
 
-This is just the beginning. By no means do I consider the website to be set in stone for you just to look at (though I need a few days off to sleep). Quite the opposite. arquillian.org is an open book. It's a Creative Commons (CC BY-SA 3.0) open source project hosted on, you guessed it, github. Clone (or fork) the repository named link:https://github.com/arquillian/arquillian.github.com[arquillian.github.com] and checkout the link:https://github.com/arquillian/arquillian.github.com/#readme.[README] The project comes complete with an link:https://github.com/arquillian/arquillian.github.com/issues[issue tracker] and link:https://github.com/arquillian/arquillian.github.com/wiki.[wiki]
+This is just the beginning. By no means do I consider the website to be set in stone for you just to look at (though I need a few days off to sleep). Quite the opposite. arquillian.org is an open book. It's a Creative Commons (CC BY-SA 3.0) open source project hosted on, you guessed it, github. Clone (or fork) the repository named https://github.com/arquillian/arquillian.github.com[arquillian.github.com] and checkout the https://github.com/arquillian/arquillian.github.com/#readme.[README] The project comes complete with an https://github.com/arquillian/arquillian.github.com/issues[issue tracker] and https://github.com/arquillian/arquillian.github.com/wiki.[wiki]
 
 It's important to recognize that the website needs to be a part of the Arquillian project just like any other module. After all, the project is only as good as the information we put out there. I'm envisioning have contributors that join the website team much the same as they might join a module. The group will be a cross section of design, outreach, messaging, documentation and, of course, automation.
 
@@ -51,7 +51,7 @@ The website reflects the quality of the software--especially in the eyes of new 
 Before I close, I want to mention some key highlights of the website. Then, I'll leave you to explore and discover the rest :)
 
 * All content managed in git and hosted on Github
-* Baked with link:https://awestruct.github.io,[Awestruct] a static site generator
+* Baked with https://awestruct.github.io,[Awestruct] a static site generator
 * A data curating pipeline written in Ruby (JRuby) as Awestruct extensions
 * Pages written in Haml (with a mix of Textile)
 * Easy to read, step-by-step guides (written in Textile, changelog retrieved via git)
@@ -69,7 +69,7 @@ Before I close, I want to mention some key highlights of the website. Then, I'll
 * Blogs and articles about Arquillian syndicated from Diigo
 * Under the watchful eye of Ike (as you can see in the upper-left hand corner)
 
-If you are curious about more details, check out the link:https://github.com/arquillian/arquillian.github.com/wiki/Information-Architecture[Information Architecture] page I drafted on the wiki about the site. Take a look at the link:https://github.com/arquillian/arquillian.github.com[README] if you want to build the site locally.
+If you are curious about more details, check out the https://github.com/arquillian/arquillian.github.com/wiki/Information-Architecture[Information Architecture] page I drafted on the wiki about the site. Take a look at the https://github.com/arquillian/arquillian.github.com[README] if you want to build the site locally.
 
 === The vision
 

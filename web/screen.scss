@@ -2401,14 +2401,14 @@ body.guide {
     dl dt {
       margin-top: 1em;
     }
-    table {
+    /*table {
        border: 1px solid $light_border;
        th {
          background-color: $palette_cerulean;
          color: $palette_white;
          white-space: nowrap;
        }
-    }
+    }*/
   }
   #sidebar {
     @include border-box;

@@ -12,7 +12,7 @@ image::/images/blog/drone_400.png[] This release brings you PhantomJS binary aut
 
 h3(highlights). Significant changes since 1.2.0.Alpha2
 
-- <i class="icon-star"></i> Support for PhantomJS binary auto resolution :=
+- icon:icon:fa-star[] Support for PhantomJS binary auto resolution :=
 The PhantomJS binary is now automatically resolved if it's not found using the `phantomjs.binary.path` property. So you don't have to specify this property anymore.
 
 arquillian.xml
@@ -24,11 +24,11 @@ arquillian.xml
 </extension>
 =:
 ----
-- <i class="icon-star"></i> New SPI Model :=
+- icon:icon:fa-star[] New SPI Model :=
 If you are writing your own Arquillian extension and you would like to use Arquillian Drone, it is now much simpler. Drone exposes events for browser configuration, creation, enrichement, enhancement and disposal, giving you full control of its lifecycle. If you have used the old SPI model, there are now other interfaces you might need to implement.
 =:
 
-- <i class="icon-star"></i> Updated to WebDriver 2.33.0 :=
+- icon:icon:fa-star[] Updated to WebDriver 2.33.0 :=
 Arquillian Drone uses WebDriver 2.33.0 by default. You can still use `selenium-bom` to override the WebDriver versions if needed.
 =:
 

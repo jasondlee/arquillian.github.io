@@ -50,7 +50,7 @@ Then include the individual modules as you see fit, by simply depending on the u
 ----
 === Which modules are available in 1.0.0.Alpha1?
 
-- <i class="icon-star"></i> JUnit :=
+- icon:icon:fa-star[] JUnit :=
 [source]
 ----
 <dependency>
@@ -63,7 +63,7 @@ Then include the individual modules as you see fit, by simply depending on the u
 The JUnit Container integration.
 =:
 
-- <i class="icon-star"></i> JUnit Standalone :=
+- icon:icon:fa-star[] JUnit Standalone :=
 [source]
 ----
 <dependency>
@@ -76,7 +76,7 @@ The JUnit Container integration.
 The JUnit Standalone Container integration.
 =:
 
-- <i class="icon-star"></i> TestNG :=
+- icon:icon:fa-star[] TestNG :=
 [source]
 ----
 <dependency>
@@ -89,7 +89,7 @@ The JUnit Standalone Container integration.
 The TestNG Container integration.
 =:
 
-- <i class="icon-star"></i> TestNG Standalone :=
+- icon:icon:fa-star[] TestNG Standalone :=
 [source]
 ----
 <dependency>
@@ -102,7 +102,7 @@ The TestNG Container integration.
 The TestNG Standalone integration.
 =:
 
-- <i class="icon-star"></i> Cuckes in Space :=
+- icon:icon:fa-star[] Cuckes in Space :=
 [source]
 ----
 <dependency>
@@ -115,7 +115,7 @@ The TestNG Standalone integration.
 Cukes in Space! allows you to deploy and run Cucumber features in the application server of your choice using the Arquillian test framework.
 =:
 
-- <i class="icon-star"></i> Arquillian Drone :=
+- icon:icon:fa-star[] Arquillian Drone :=
 [source]
 ----
 <dependency>
@@ -128,7 +128,7 @@ Cukes in Space! allows you to deploy and run Cucumber features in the applicatio
 The Arquillian Drone provides a simple way how to write functional tests for an application with a web-based user interface. Arquillian Drone brings the power of WebDriver into the Arquillian framework. WebDriver provides a language how to communicate with a browser, like filling the forms, navigating on the pages and validating their content.
 =:
 
-- <i class="icon-star"></i> Arquillian Graphene :=
+- icon:icon:fa-star[] Arquillian Graphene :=
 [source]
 ----
 <dependency>
@@ -141,7 +141,7 @@ The Arquillian Drone provides a simple way how to write functional tests for an 
 Graphene project is designed as set of extensions for Selenium WebDriver project focused on rapid development and usability in Java environment.
 =:
 
-- <i class="icon-star"></i> Arquillian Graphene Recorder :=
+- icon:icon:fa-star[] Arquillian Graphene Recorder :=
 [source]
 ----
 <dependency>
@@ -154,7 +154,7 @@ Graphene project is designed as set of extensions for Selenium WebDriver project
 Browser screenshooter is an extension to Arquillian platform which provides the possibility to take screenshots of your tests. Only browser window is screened.
 =:
 
-- <i class="icon-star"></i> Arquillian Warp :=
+- icon:icon:fa-star[] Arquillian Warp :=
 [source]
 ----
 <dependency>
@@ -169,7 +169,7 @@ Warp fills the void between client-side and server-side testing.
 This extension allow you to write client-side test which asserts server-side logic.
 =:
 
-- <i class="icon-star"></i> Arquillian Warp JSF :=
+- icon:icon:fa-star[] Arquillian Warp JSF :=
 [source]
 ----
 <dependency>
@@ -182,7 +182,7 @@ This extension allow you to write client-side test which asserts server-side log
 Warp JSF adds additional Warp capabilities to JSF requests.
 =:
 
-- <i class="icon-star"></i> Arquillian Transaction JTA :=
+- icon:icon:fa-star[] Arquillian Transaction JTA :=
 [source]
 ----
 <dependency>
@@ -195,7 +195,7 @@ Warp JSF adds additional Warp capabilities to JSF requests.
 Arquillian Transaction Extension allow you to influence the Transactional behavior of the Test via annotations.
 =:
 
-- <i class="icon-star"></i> Arquillian Persistence :=
+- icon:icon:fa-star[] Arquillian Persistence :=
 [source]
 ----
 <dependency>
@@ -208,7 +208,7 @@ Arquillian Transaction Extension allow you to influence the Transactional behavi
 Arquillian Persistence Extension was created to help you writing tests where persistence layer is involved. Inspired by great framework called Unitils, it brings bunch of annotations to help you deal with the underlying data storage.
 =:
 
-- <i class="icon-star"></i> Arquillian Spring :=
+- icon:icon:fa-star[] Arquillian Spring :=
 [source]
 ----
 <dependency>
@@ -221,7 +221,7 @@ Arquillian Persistence Extension was created to help you writing tests where per
 p.
 =:
 
-- <i class="icon-star"></i> Arquillian Spring Transaction :=
+- icon:icon:fa-star[] Arquillian Spring Transaction :=
 [source]
 ----
 <dependency>
@@ -234,7 +234,7 @@ p.
 p.
 =:
 
-- <i class="icon-star"></i> Arquillian Spring Persistence :=
+- icon:icon:fa-star[] Arquillian Spring Persistence :=
 [source]
 ----
 <dependency>
@@ -247,7 +247,7 @@ p.
 p.
 =:
 
-- <i class="icon-star"></i> Arquillian Spring Warp :=
+- icon:icon:fa-star[] Arquillian Spring Warp :=
 [source]
 ----
 <dependency>
@@ -260,7 +260,7 @@ p.
 p.
 =:
 
-- <i class="icon-star"></i> Arquillian Byteman :=
+- icon:icon:fa-star[] Arquillian Byteman :=
 [source]
 ----
 <dependency>
@@ -275,7 +275,7 @@ Byteman integration for the Arquillian Project
 Mocking 2.0, Runtime bytecode manipulation in Integration tests.
 =:
 
-- <i class="icon-star"></i> Arquillian Jacoco :=
+- icon:icon:fa-star[] Arquillian Jacoco :=
 [source]
 ----
 <dependency>
@@ -288,7 +288,7 @@ Mocking 2.0, Runtime bytecode manipulation in Integration tests.
 Automagic remote in-container code coverage
 =:
 
-- <i class="icon-star"></i> Arquillian Recorder :=
+- icon:icon:fa-star[] Arquillian Recorder :=
 [source]
 ----
 <dependency>
@@ -301,7 +301,7 @@ Automagic remote in-container code coverage
 Arquillian Recorder project brings neat reports of your Arquillian tests.
 =:
 
-- <i class="icon-star"></i> Arquillian Recorder API :=
+- icon:icon:fa-star[] Arquillian Recorder API :=
 [source]
 ----
 <dependency>
@@ -316,7 +316,7 @@ Arquillian Recorder API is a module with only the API and SPI dependencies for R
 See Arquillian Recorder above.
 =:
 
-- <i class="icon-star"></i> Arquillian REST RestEasy 2.x :=
+- icon:icon:fa-star[] Arquillian REST RestEasy 2.x :=
 [source]
 ----
 <dependency>
@@ -331,7 +331,7 @@ Arquillian REST Client Extension allows you to test your RESTful applications on
 Sometimes you need to test your REST app as a black box. You know the interface (the contract), you have some input and know what results you expect. For that purpose Arquillian REST Client Extension is your friend.
 =:
 
-- <i class="icon-star"></i> Arquillian REST RestEasy 3.x :=
+- icon:icon:fa-star[] Arquillian REST RestEasy 3.x :=
 [source]
 ----
 <dependency>
@@ -346,7 +346,7 @@ Arquillian REST Client Extension allows you to test your RESTful applications on
 Sometimes you need to test your REST app as a black box. You know the interface (the contract), you have some input and know what results you expect. For that purpose Arquillian REST Client Extension is your friend.
 =:
 
-- <i class="icon-star"></i> Arquillian REST JAXRS 2.0 :=
+- icon:icon:fa-star[] Arquillian REST JAXRS 2.0 :=
 [source]
 ----
 <dependency>
@@ -361,7 +361,7 @@ Arquillian REST Client Extension allows you to test your RESTful applications on
 Sometimes you need to test your REST app as a black box. You know the interface (the contract), you have some input and know what results you expect. For that purpose Arquillian REST Client Extension is your friend.
 =:
 
-- <i class="icon-star"></i> Arquillian REST Jersey :=
+- icon:icon:fa-star[] Arquillian REST Jersey :=
 [source]
 ----
 <dependency>
@@ -376,7 +376,7 @@ Arquillian REST Client Extension allows you to test your RESTful applications on
 Sometimes you need to test your REST app as a black box. You know the interface (the contract), you have some input and know what results you expect. For that purpose Arquillian REST Client Extension is your friend.
 =:
 
-- <i class="icon-star"></i> Arquillian REST Warp RestEasy :=
+- icon:icon:fa-star[] Arquillian REST Warp RestEasy :=
 [source]
 ----
 <dependency>
@@ -391,7 +391,7 @@ Arquillian Warp REST Extension allows you to test your RESTful applications on t
 This extension brings tools for intercepting the state of the executing service and exercise it through in container tests that can be executed directly before or after the service is being invoked.
 =:
 
-- <i class="icon-star"></i> Arquillian REST Warp Jersey :=
+- icon:icon:fa-star[] Arquillian REST Warp Jersey :=
 [source]
 ----
 <dependency>
@@ -406,7 +406,7 @@ Arquillian Warp REST Extension allows you to test your RESTful applications on t
 This extension brings tools for intercepting the state of the executing service and exercise it through in container tests that can be executed directly before or after the service is being invoked.
 =:
 
-- <i class="icon-star"></i> Arquillian REST Warp JAXRS 2.0 :=
+- icon:icon:fa-star[] Arquillian REST Warp JAXRS 2.0 :=
 [source]
 ----
 <dependency>
@@ -421,7 +421,7 @@ Arquillian Warp REST Extension allows you to test your RESTful applications on t
 This extension brings tools for intercepting the state of the executing service and exercise it through in container tests that can be executed directly before or after the service is being invoked.
 =:
 
-- <i class="icon-star"></i> Arquillian REST Warp CXF :=
+- icon:icon:fa-star[] Arquillian REST Warp CXF :=
 [source]
 ----
 <dependency>
@@ -436,7 +436,7 @@ Arquillian Warp REST Extension allows you to test your RESTful applications on t
 This extension brings tools for intercepting the state of the executing service and exercise it through in container tests that can be executed directly before or after the service is being invoked.
 =:
 
-- <i class="icon-star"></i> Arquillian Cube Docker :=
+- icon:icon:fa-star[] Arquillian Cube Docker :=
 [source]
 ----
 <dependency>
@@ -455,7 +455,7 @@ The key point here is that if Docker is used as deployable platform in productio
 But it also lets you start a container with every required service like database, mail server, …​ and instead of stubbing or using fake objects your tests can use real servers.
 =:
 
-- <i class="icon-star"></i> Arquillian Cube Containerless :=
+- icon:icon:fa-star[] Arquillian Cube Containerless :=
 [source]
 ----
 <dependency>
@@ -470,7 +470,7 @@ Arquillian Cube is an Arquillian extension that can be used to manager Docker co
 The Containerless container integrates Docker images as normal Arquillian Containers without the need for any Java EE style server as a target.
 =:
 
-- <i class="icon-star"></i> Arquillian Governor JIRA :=
+- icon:icon:fa-star[] Arquillian Governor JIRA :=
 [source]
 ----
 <dependency>
@@ -483,7 +483,7 @@ The Containerless container integrates Docker images as normal Arquillian Contai
 Arquillian Governor Extension and the implementations which use its API give you the possibility to programmatically choose what test methods of your Arquillian tests are going to be executed and what are going to be skipped by putting your custom annotations on the test methods.
 =:
 
-- <i class="icon-star"></i> Arquillian Governor GitHub :=
+- icon:icon:fa-star[] Arquillian Governor GitHub :=
 [source]
 ----
 <dependency>
@@ -496,7 +496,7 @@ Arquillian Governor Extension and the implementations which use its API give you
 Arquillian Governor Extension and the implementations which use its API give you the possibility to programmatically choose what test methods of your Arquillian tests are going to be executed and what are going to be skipped by putting your custom annotations on the test methods.
 =:
 
-- <i class="icon-star"></i> Arquillian Governor Skipper :=
+- icon:icon:fa-star[] Arquillian Governor Skipper :=
 [source]
 ----
 <dependency>
@@ -509,7 +509,7 @@ Arquillian Governor Extension and the implementations which use its API give you
 Arquillian Governor Extension and the implementations which use its API give you the possibility to programmatically choose what test methods of your Arquillian tests are going to be executed and what are going to be skipped by putting your custom annotations on the test methods.
 =:
 
-- <i class="icon-star"></i> Arquillian Spacelift :=
+- icon:icon:fa-star[] Arquillian Spacelift :=
 [source]
 ----
 <dependency>
@@ -522,7 +522,7 @@ Arquillian Governor Extension and the implementations which use its API give you
 Arquillian process and package manager. Makes executing an external process or fetching platform dependent dependencies an easier job.
 =:
 
-- <i class="icon-star"></i> Arquillian Chameleon Container :=
+- icon:icon:fa-star[] Arquillian Chameleon Container :=
 [source]
 ----
 <dependency>
@@ -539,4 +539,4 @@ Testing against several containers (JBoss AS / JBoss EAP / WildFly) or even swit
 Chameleon Containers are able to quickly adopt to your needs without too much hassle.
 =:
 
-For more information please see the link:https://github.com/arquillian/arquillian-universe-bom#arquillian-universe-unified-dependencies.[documentation]
+For more information please see the https://github.com/arquillian/arquillian-universe-bom#arquillian-universe-unified-dependencies.[documentation]

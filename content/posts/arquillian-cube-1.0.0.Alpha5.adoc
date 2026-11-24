@@ -8,7 +8,7 @@ tags: [announcement]
 ---
 h3(highlights). What's included in the Alpha5 release?
 
-- <i class="icon-star"></i> New CubeController APIs :=
+- icon:icon:fa-star[] New CubeController APIs :=
 
 The `CubeController` API got a bit of an upgrade and you can now programtically do things like copy files and check internal states.
 
@@ -40,14 +40,14 @@ void copyLog(String cubeId, boolean follow, boolean stdout, boolean stderr, bool
 =:
 
 
-- <i class="icon-star"></i> New external configuration file :=
+- icon:icon:fa-star[] New external configuration file :=
 
 The configuration property `dockerContainers` or `dockerContainersFile` can now be replaced by simply having a file on classpath called `cube`. If the file exists and the `dockerContainersX` configuration options are not set then this file will be read instead. The format of the content of the file is still the same.
 
 =:
 
 
-- <i class="icon-star"></i> Default await strategy changed :=
+- icon:icon:fa-star[] Default await strategy changed :=
 
 The default await strategy has up until now been `NativeAwaitStrategy` which use the `Docker` API to see if the container has started or not. This highly depends on the container and how it's written.
 

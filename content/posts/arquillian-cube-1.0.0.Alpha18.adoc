@@ -10,7 +10,7 @@ New version of Arquillian Cube 1.0.0.Alpha18 has been released!
 
 === What's new
 
-<i class="icon-star"></i> **Arquillian Cube BOM**
+icon:icon:fa-star[] **Arquillian Cube BOM**
 
 Arquillian Cube BOM has been released so you can unify naming and versions of Arquillian Cube.
 
@@ -43,8 +43,8 @@ Then you can include the individual modules such as:
     <type>pom</type>
 </dependency>
 ----
-<i class="icon-star"></i> **Add AssertJ matcher for current running processes**
+icon:icon:fa-star[] **Add AssertJ matcher for current running processes**
 
 You can assert on current running processes on given container by doing: `assertThat(docker).container("mycontainer").hasProcessRunning("name of process")`
 
-Kudos to link:https://github.com/iocanel[Ioannis Canellos] for internal enhancements on Kubernetes and OpenShift integration.
+Kudos to https://github.com/iocanel[Ioannis Canellos] for internal enhancements on Kubernetes and OpenShift integration.

@@ -16,7 +16,7 @@ We've switched our integration tests to run with WildFly 8.0.0.CR1 by default.
 
 === Filtering Requests by GET/POST Parameter
 
-As you link:https://community.jboss.org/thread/234234,[may notice] Warp didn't support filtering the requests. Moreover `Alpha5` didn't even have a way to get the relevant information from the `HttpRequest` interface. This is now fixed with `Alpha6` and you can start using this new API:
+As you https://community.jboss.org/thread/234234,[may notice] Warp didn't support filtering the requests. Moreover `Alpha5` didn't even have a way to get the relevant information from the `HttpRequest` interface. This is now fixed with `Alpha6` and you can start using this new API:
 
 [source]
 ----
@@ -25,7 +25,7 @@ Warp
    .observe(request().parameter().equal("id", "12345"))
    .inspect(Inspection);
 ----
-You can find a better link:https://github.com/arquillian/arquillian-extension-warp/blob/master/ftest/src/test/java/org/jboss/arquillian/warp/ftest/observer/TestHttpParameterFiltering.java#L79.[example in the functional test suite]
+You can find a better https://github.com/arquillian/arquillian-extension-warp/blob/master/ftest/src/test/java/org/jboss/arquillian/warp/ftest/observer/TestHttpParameterFiltering.java#L79.[example in the functional test suite]
 
 === Upgrade to LittleProxy 1.0.0-beta-5 and Netty 4
 

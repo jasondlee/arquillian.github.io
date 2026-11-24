@@ -13,11 +13,11 @@ This release contained quite a large amount of changes, compared to previously.
 
 === Some of the highlights in this release
 
-<i class="icon-star"></i> GateIn and Pluto portlet container implementations are now included as implementations of the portal extension instead of being in separate repositories.
+icon:icon:fa-star[] GateIn and Pluto portlet container implementations are now included as implementations of the portal extension instead of being in separate repositories.
 
-<i class="icon-star"></i> Add the ability to run integration testing against the portlet containers, and different servlet containers.
+icon:icon:fa-star[] Add the ability to run integration testing against the portlet containers, and different servlet containers.
 
-<i class="icon-star"></i> Extend link:/modules/warp-extension/[Warp] to cater for regular and JSF Portlets.
+icon:icon:fa-star[] Extend link:/modules/warp-extension/[Warp] to cater for regular and JSF Portlets.
 
 === Warp extensions for portlets
 

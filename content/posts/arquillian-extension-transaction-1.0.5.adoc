@@ -8,4 +8,4 @@ tags: [announcement]
 ---
 We just released a new version of the Transaction Extension with one important fix - now you are able to easily use this extension for projects where you have both client and in-container tests.
 
-Many thanks to link:https://github.com/rmpestano[Rafael Pestano]  for making this happen!
+Many thanks to https://github.com/rmpestano[Rafael Pestano]  for making this happen!

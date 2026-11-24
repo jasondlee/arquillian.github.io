@@ -10,7 +10,7 @@ New version of Arquillian Cube 1.1.0 has been released with new features and few
 
 === What's new
 
-<i class="icon-star"></i> **Possibility for other custom strategies besides `customAwaitStrategy`**
+icon:icon:fa-star[] **Possibility for other custom strategies besides `customAwaitStrategy`**
 
 BeforeStop events can be very restrictive at times. Now you can write your own `BeforeStop` logic. To implement a custom before stop logic, you need to create a class implementing `org.arquillian.cube.spi.beforeStop.BeforeStopAction` and registering it on cube definition.
 
@@ -37,7 +37,7 @@ tomcat:
     - customBeforeStopAction:
       strategy: org.arquillian.cube.docker.impl.beforeStop.CustomBeforeStopActionImpl
 ----
-<i class="icon-star"></i> **Add possibility to ignore docker-compose location / (and default ones)**
+icon:icon:fa-star[] **Add possibility to ignore docker-compose location / (and default ones)**
 
 New cube property has been added to disable the cube definitions. This is useful if you are using container objects for testing and you've got a `docker-compose` on default locations and you won't to be used by cube.
 
@@ -49,4 +49,4 @@ New cube property has been added to disable the cube definitions. This is useful
 ----
 By default its value is false.
 
-Many thanks to link:https://github.com/jamesnetherton[James Netherton] and link:https://github.com/jelmew[jelmew] for their help.
+Many thanks to https://github.com/jamesnetherton[James Netherton] and https://github.com/jelmew[jelmew] for their help.

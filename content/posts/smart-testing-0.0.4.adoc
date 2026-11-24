@@ -21,7 +21,7 @@ Using annotation like below you can define classes or packages which particular 
 @ComponentUnderTest(packages = "org.acme.main.superbiz.*")
 public class AcmeServiceRestTest { ... }
 ----
-Check our detailed link:http://arquillian.org/smart-testing/#_explicitly_set[documentation] on how to use it.
+Check our detailed https://arquillian.org/smart-testing/#_explicitly_set[documentation] on how to use it.
 
 === What's next
 

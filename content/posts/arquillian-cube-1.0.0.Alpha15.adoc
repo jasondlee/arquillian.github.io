@@ -6,11 +6,11 @@ link: /blog/2016/09/01/arquillian-cube-1-0-0-Alpha15/
 title: Arquillian Cube 1 0 0 Alpha15
 tags: [announcement]
 ---
-Apart from bug fixes in the openshift module, we brought very anticipated new feature - support for Kubernetes. This was a joint effort with the amazing link:https://fabric8.io/.[`fabric-8` team]
+Apart from bug fixes in the openshift module, we brought very anticipated new feature - support for Kubernetes. This was a joint effort with the amazing https://fabric8.io/.[`fabric-8` team]
 
 === New Features
 
-- <i class="icon-star"></i> Kubernetes Support :=
+- icon:icon:fa-star[] Kubernetes Support :=
 
 The kubernetes extension helps you write and run integration tests for your Kubernetes/Openshift application.
 
@@ -38,7 +38,7 @@ public class HelloWorldTest {
 
 In this example, test reads for `kubernetes.json` file form the root of the classpath, deploys everything and injects Kubernetes components into the test. Notice that you can assert that elements are correctly configured as well as getting information for connecting to the services and validate they have been deployed correctly.
 
-You can also import link:https://github.com/fabric8io/fabric8/tree/master/components/kubernetes-assertions,[`io.fabric8:kubernetes-assertions`] which is built on top of excellent link:http://joel-costigliola.github.io/assertj/[`assertj`] project, you'll be able to write assertions like:
+You can also import https://github.com/fabric8io/fabric8/tree/master/components/kubernetes-assertions,[`io.fabric8:kubernetes-assertions`] which is built on top of excellent https://joel-costigliola.github.io/assertj/[`assertj`] project, you'll be able to write assertions like:
 
 [source]
 ----
@@ -60,16 +60,16 @@ public class ExampleTest {
   }
 }
 
-You can read more about Kubernetes integration at link:http://arquillian.org/arquillian-cube/#_kubernetes[http://arquillian.org/arquillian-cube/#_kubernetes] and full example at link:https://github.com/arquillian/arquillian-cube/tree/master/kubernetes/ftest-kubernetes[https://github.com/arquillian/arquillian-cube/tree/master/kubernetes/ftest-kubernetes]
+You can read more about Kubernetes integration at https://arquillian.org/arquillian-cube/#_kubernetes[http://arquillian.org/arquillian-cube/#_kubernetes] and full example at https://github.com/arquillian/arquillian-cube/tree/master/kubernetes/ftest-kubernetes[https://github.com/arquillian/arquillian-cube/tree/master/kubernetes/ftest-kubernetes]
 
 =:
 
-- <i class="icon-star"></i> Fabric8 Support :=
+- icon:icon:fa-star[] Fabric8 Support :=
 
 The Fabric8 extension can be used along with the Kubernetes extension to provide a tighter integration with the Fabric8 Microservices Platform.
 
 It provides `Fabric8Label` provider and `Fabric8Annotation` provider.
 
-You can read more about Fabric 8 integration at link:http://arquillian.org/arquillian-cube/#_fabric8[http://arquillian.org/arquillian-cube/#_fabric8]
+You can read more about Fabric 8 integration at https://arquillian.org/arquillian-cube/#_fabric8[http://arquillian.org/arquillian-cube/#_fabric8]
 
 =:

@@ -8,7 +8,7 @@ tags: [announcement]
 ---
 Apart from many bug fixes and components upgrades, this release also contains a new feature:
 
-- <i class="icon-star"></i> @Page injection is newly supported also for parameter injection in test methods. :=
+- icon:icon:fa-star[] @Page injection is newly supported also for parameter injection in test methods. :=
 
 So you can use:
 

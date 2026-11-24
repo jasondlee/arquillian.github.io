@@ -6,7 +6,7 @@ title: Arquillian Core 1 4 0 Final
 author: Arquillian Project
 tags: [announcement]
 ---
-<i class="icon-star"></i> **Extended expression language in Arquillian configuration**
+icon:icon:fa-star[] **Extended expression language in Arquillian configuration**
 
 In `arquillian.xml` file, properties are always defined explicitly, as a system property `${myproperty}` or as an environment variable `${env.myenvironment}`. But in both cases values are set before test execution.
 
@@ -22,7 +22,7 @@ interface PropertyResolver {
 ----
 `key` attribute is the expression set in `arquillian.xml` file as property value and it returns the resolved value.
 
-You can see how we implement at Arquillian Core the system property/environment variable resolution using this SPI at link:https://github.com/arquillian/arquillian-core/blob/master/config/impl-base/src/main/java/org/jboss/arquillian/config/impl/extension/ConfigExtension.java#L34[registration of PropertyResolver] and link:https://github.com/arquillian/arquillian-core/blob/master/config/impl-base/src/main/java/org/jboss/arquillian/config/impl/extension/SystemPropertiesConfigurationPlaceholderResolver.java.[implementing PropertyResolver]
+You can see how we implement at Arquillian Core the system property/environment variable resolution using this SPI at https://github.com/arquillian/arquillian-core/blob/master/config/impl-base/src/main/java/org/jboss/arquillian/config/impl/extension/ConfigExtension.java#L34[registration of PropertyResolver] and https://github.com/arquillian/arquillian-core/blob/master/config/impl-base/src/main/java/org/jboss/arquillian/config/impl/extension/SystemPropertiesConfigurationPlaceholderResolver.java.[implementing PropertyResolver]
 
 Currently apart from resolving properties from system properties and environment variables, we added a resolution of locations from classpath. For example:
 

@@ -8,7 +8,7 @@ tags: [announcement]
 ---
 h3(highlights). What's included in the Alpha8 release?
 
-- <i class="icon-star"></i> System properties resolution in Docker Compose :=
+- icon:icon:fa-star[] System properties resolution in Docker Compose :=
 [source]
 ----
 tomcat:
@@ -24,7 +24,7 @@ Normal property resolution is not done on the configured docker-compose file.
 =:
 
 
-- <i class="icon-star"></i> Cache URLAsset for ShrinkWrap :=
+- icon:icon:fa-star[] Cache URLAsset for ShrinkWrap :=
 [source]
 ----
 archive.addAsset(

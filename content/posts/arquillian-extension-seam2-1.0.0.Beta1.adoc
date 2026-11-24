@@ -10,12 +10,12 @@ We have bunch of small but important improvements in our extension for all Seam 
 
 === Some of the highlights in this release
 
-<i class="icon-star"></i> Injection of `Identity` is now supported in the Arquillian powered tests.
+icon:icon:fa-star[] Injection of `Identity` is now supported in the Arquillian powered tests.
 
-<i class="icon-star"></i> Your tests can now exercise conversation scoped components!
+icon:icon:fa-star[] Your tests can now exercise conversation scoped components!
 
-<i class="icon-star"></i> Seam 2.3 and JBoss AS 7 are now covered by our test suite thanks to link:https://github.com/tveronese[Thiago Veronese]
+icon:icon:fa-star[] Seam 2.3 and JBoss AS 7 are now covered by our test suite thanks to https://github.com/tveronese[Thiago Veronese]
 
-<i class="icon-star"></i> Seam 2 autopacking based on Maven can now use arbitraty `settings.xml` when specified through `mvn.alternate.settings` system property.
+icon:icon:fa-star[] Seam 2 autopacking based on Maven can now use arbitraty `settings.xml` when specified through `mvn.alternate.settings` system property.
 
 We look forward to hearing your feedback about this release in the link:#{site.project_space}![community forums]

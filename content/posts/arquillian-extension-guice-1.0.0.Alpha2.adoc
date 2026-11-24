@@ -9,8 +9,8 @@ tags: [announcement]
 ---
 h3(highlights). Some of the highlights in this release
 
-- <i class="icon-star"></i> Servlet integration :=
-This release bring one new cool feature, integration with the link:https://code.google.com/p/google-guice/wiki/Servlets[Guice Servlet] extension =:
+- icon:icon:fa-star[] Servlet integration :=
+This release bring one new cool feature, integration with the https://code.google.com/p/google-guice/wiki/Servlets[Guice Servlet] extension =:
 
 The whole integration requires only two simple steps to make the test use the web configured Guice injector.
 

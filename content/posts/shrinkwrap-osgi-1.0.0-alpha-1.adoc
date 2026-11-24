@@ -22,4 +22,4 @@ BndProjectBuilder bndProjectBuilder = ShrinkWrap.create(BndProjectBuilder.class)
 	    .addProjectPropertiesFile(commonBndFile);
 JavaArchive javaArchive = bndProjectBuilder.as(JavaArchive.class);
 ----
-You can find examples of how to use it in link:https://github.com/arquillian/arquillian-extension-liferay/blob/master/arquillian-deployment-generator-bnd/src/main/java/org/arquillian/liferay/deploymentscenario/BndDeploymentScenarioGenerator.java.[BndDeploymentScenarioGenerator]
+You can find examples of how to use it in https://github.com/arquillian/arquillian-extension-liferay/blob/master/arquillian-deployment-generator-bnd/src/main/java/org/arquillian/liferay/deploymentscenario/BndDeploymentScenarioGenerator.java.[BndDeploymentScenarioGenerator]

@@ -10,11 +10,11 @@ This is the first release of the Arquillian GWT extension which aims to bring tr
 
 === Highlighted Features
 
-- <i class="icon-star"></i> Run GWT integration tests in Arquillian containers :=
+- icon:icon:fa-star[] Run GWT integration tests in Arquillian containers :=
 
 This means that GWT integration tests can break free and execute in the actual runtime container instead of being tied to GWT’s embedded Jetty server. =:
 
-- <i class="icon-star"></i> Combining client-side and in-container tests :=
+- icon:icon:fa-star[] Combining client-side and in-container tests :=
 
 It is possible to combine GWT client-side and standard in-container tests in the same test class. This allows to test features without having to worry about the client-server bridge and should pave the way for future support of Arquillian Warp and Drone in GWT integration tests. =:
 

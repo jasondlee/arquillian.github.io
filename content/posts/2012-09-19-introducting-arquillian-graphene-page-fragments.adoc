@@ -6,9 +6,9 @@ author: jhuska
 tags: [graphene, selenium, page-fragment, best-practice]
 link: /blog/2012/09/19/introducting-arquillian-graphene-page-fragments/
 ---
-Tools like _Arquillian Graphene_, _WebDriver_, or just plain _Selenium_ combined with concepts like link:http://code.google.com/p/selenium/wiki/PageObjects[_Page Objects_] can help you automate your functional(integration, whatever...) web UI tests. We have already introduced some of the advances brought to you by _Arquillian Graphene_ link:http://arquillian.org/blog/tags/graphene/.[earlier] In this blog entry we will look a bit deeper into a new concept introduced in _Arquillian Graphene_ 2.0.0.Alpha2; _Page Fragments_.
+Tools like _Arquillian Graphene_, _WebDriver_, or just plain _Selenium_ combined with concepts like https://code.google.com/p/selenium/wiki/PageObjects[_Page Objects_] can help you automate your functional(integration, whatever...) web UI tests. We have already introduced some of the advances brought to you by _Arquillian Graphene_ https://arquillian.org/blog/tags/graphene/.[earlier] In this blog entry we will look a bit deeper into a new concept introduced in _Arquillian Graphene_ 2.0.0.Alpha2; _Page Fragments_.
 
-Consider the following example taken from the RichFaces link:http://showcase.richfaces.org/richfaces/component-sample.jsf?demo=autocomplete&sample=modes&skin=blueSky.[component showcase] The page under test contain three Autocomplete widgets.
+Consider the following example taken from the RichFaces https://showcase.richfaces.org/richfaces/component-sample.jsf?demo=autocomplete&sample=modes&skin=blueSky.[component showcase] The page under test contain three Autocomplete widgets.
 
 [source]
 ----
@@ -88,7 +88,7 @@ public class TestAutocompleteWidgets extends AbstractGrapheneTest {
 
 In my opinion you should have a clean answer to all of these questions. You are probably aware that tests should be loosely coupled with the underlying HTML structure of the application under test as it makes tests more robust and changes in the HTML structure of the page will not directly affect all tests.
 
-Let's apply the link:http://code.google.com/p/selenium/wiki/PageObjects[_Page Objects_] pattern to split the HTML structure and the test logic. The _Page Object_ will encapsulate the HTML structure so when the HTML change, only your _Page Objects_ has to change.
+Let's apply the https://code.google.com/p/selenium/wiki/PageObjects[_Page Objects_] pattern to split the HTML structure and the test logic. The _Page Object_ will encapsulate the HTML structure so when the HTML change, only your _Page Objects_ has to change.
 
 * _But what about when I'm testing another application that use the same Autocomplete widget?_
 
@@ -256,4 +256,4 @@ public class TestWhichUsesPageFragments extend AbstractTest {
 
 As your application grow, the only thing that needs to change is the root references of your _Page Fragments_. Last but not least you will be able to make your _Page Fragment_ availabe to be used by other tests in other applications.
 
-To try _Page Fragments_ check out the Graphene 2.0.0.Alpha2 release. Getting start information can be found in the link:https://docs.jboss.org/author/display/ARQGRA2/Page+Abstractions.[Reference Documentation]
+To try _Page Fragments_ check out the Graphene 2.0.0.Alpha2 release. Getting start information can be found in the https://docs.jboss.org/author/display/ARQGRA2/Page+Abstractions.[Reference Documentation]

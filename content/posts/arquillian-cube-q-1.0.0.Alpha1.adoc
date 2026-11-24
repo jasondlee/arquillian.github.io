@@ -14,18 +14,18 @@ There are several level of chaos that you might introduce in order to verify how
 
 === Supported Chaos
 
-- <i class="icon-star"></i> Network Chaos :=
+- icon:icon:fa-star[] Network Chaos :=
 
-Arquillian Cube Q implements network chaos leveraging link:https://github.com/Shopify/toxiproxy.[Toxiproxy project]
+Arquillian Cube Q implements network chaos leveraging https://github.com/Shopify/toxiproxy.[Toxiproxy project]
 
 You can use following toxics:
 
-* link:https://github.com/Shopify/toxiproxy#latency[latency]
-* link:https://github.com/Shopify/toxiproxy#down[down]
-* link:https://github.com/Shopify/toxiproxy#bandwidth[bandwidth]
-* link:https://github.com/Shopify/toxiproxy#slow_close[slow close]
-* link:https://github.com/Shopify/toxiproxy#timeout[timeout]
-* link:https://github.com/Shopify/toxiproxy#slicer[slicer]
+* https://github.com/Shopify/toxiproxy#latency[latency]
+* https://github.com/Shopify/toxiproxy#down[down]
+* https://github.com/Shopify/toxiproxy#bandwidth[bandwidth]
+* https://github.com/Shopify/toxiproxy#slow_close[slow close]
+* https://github.com/Shopify/toxiproxy#timeout[timeout]
+* https://github.com/Shopify/toxiproxy#slicer[slicer]
 
 A test with network chaos with Arquillian Cube Q looks like:
 
@@ -57,13 +57,13 @@ public class ToxicFuntionalTestCase {
 
 In this example, the communication with `pingpong` container on exposed port `8080` is toxified with a latency of 4 seconds.
 
-You can read more about network chaos at link:https://github.com/arquillian/arquillian-cube-q#network-chaos[https://github.com/arquillian/arquillian-cube-q#network-chaos] and an example at link:https://github.com/arquillian/arquillian-cube-q/tree/master/ftest-toxic[https://github.com/arquillian/arquillian-cube-q/tree/master/ftest-toxic]
+You can read more about network chaos at https://github.com/arquillian/arquillian-cube-q#network-chaos[https://github.com/arquillian/arquillian-cube-q#network-chaos] and an example at https://github.com/arquillian/arquillian-cube-q/tree/master/ftest-toxic[https://github.com/arquillian/arquillian-cube-q/tree/master/ftest-toxic]
 
 =:
 
-- <i class="icon-star"></i> Container Chaos :=
+- icon:icon:fa-star[] Container Chaos :=
 
-In order to introduce chaos to the container, Arquillian Q integrates with link:https://github.com/gaia-adm/pumba.[Pumba project]
+In order to introduce chaos to the container, Arquillian Q integrates with https://github.com/gaia-adm/pumba.[Pumba project]
 
 It supports following toxics:
 
@@ -105,13 +105,13 @@ public class PumbaFunctionalTestCase {
 
 In this example, containers called `pingpong` are killed every 4 seconds.
 
-You can read more about container chaos at link:https://github.com/arquillian/arquillian-cube-q#container-chaos[https://github.com/arquillian/arquillian-cube-q#container-chaos] and an example at link:https://github.com/arquillian/arquillian-cube-q/tree/master/ftest-pumba[https://github.com/arquillian/arquillian-cube-q/tree/master/ftest-pumba]
+You can read more about container chaos at https://github.com/arquillian/arquillian-cube-q#container-chaos[https://github.com/arquillian/arquillian-cube-q#container-chaos] and an example at https://github.com/arquillian/arquillian-cube-q/tree/master/ftest-pumba[https://github.com/arquillian/arquillian-cube-q/tree/master/ftest-pumba]
 
 =:
 
-- <i class="icon-star"></i> Operative System Chaos :=
+- icon:icon:fa-star[] Operative System Chaos :=
 
-To do operative system chaos Arquillian Q uses some modified version of link:https://github.com/Netflix/SimianArmy[Netflix Simian Army] project scripts.
+To do operative system chaos Arquillian Q uses some modified version of https://github.com/Netflix/SimianArmy[Netflix Simian Army] project scripts.
 
 At this moment we provide:
 
@@ -148,7 +148,7 @@ public class SimianArmyFunctionalTestCase {
 
 p.This test burns one of the CPU
 
-You can read more about operative system chaos at link:https://github.com/arquillian/arquillian-cube-q#operative-system-chaos[https://github.com/arquillian/arquillian-cube-q#operative-system-chaos] and an example at link:https://github.com/arquillian/arquillian-cube-q/tree/master/ftest-simianarmy[https://github.com/arquillian/arquillian-cube-q/tree/master/ftest-simianarmy]
+You can read more about operative system chaos at https://github.com/arquillian/arquillian-cube-q#operative-system-chaos[https://github.com/arquillian/arquillian-cube-q#operative-system-chaos] and an example at https://github.com/arquillian/arquillian-cube-q/tree/master/ftest-simianarmy[https://github.com/arquillian/arquillian-cube-q/tree/master/ftest-simianarmy]
 
 =:
 

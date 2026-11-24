@@ -17,7 +17,7 @@ The second Alpha release of Drone 2.1.0 brings:
 
 == Edge
 
-After a long time, the Microsoft Edge Web Browser is supported by Drone. Big thanks to link:https://github.com/tomasdavidorg/[Tomas David] as he is the hero who implemented and tested this feature.
+After a long time, the Microsoft Edge Web Browser is supported by Drone. Big thanks to https://github.com/tomasdavidorg/[Tomas David] as he is the hero who implemented and tested this feature.
 
 To use Edge in you UI tests specify `edge` as a `browser` property in your arquillian.xml file:
 
@@ -25,7 +25,7 @@ To use Edge in you UI tests specify `edge` as a `browser` property in your arqui
 ----
 <property name="browser">edge</property>
 ----
-In case of Edge, Drone provides also the automatic download feature - for more information see link:http://arquillian.org/arquillian-extension-drone/#_automatic_download[Drone documentation]
+In case of Edge, Drone provides also the automatic download feature - for more information see https://arquillian.org/arquillian-extension-drone/#_automatic_download[Drone documentation]
 
 
 == Selenium Server command line arguments

@@ -13,11 +13,11 @@ This release is (hopefully) the last step before the final release of the second
 
 === Significant changes and additions
 
-<i class="icon-star"></i> Support for Drone webdriver injection in `BeforeClass`
+icon:icon:fa-star[] Support for Drone webdriver injection in `BeforeClass`
 
-<i class="icon-star"></i> Drones with a deployment scoped life cycle are now more tightly connected to the deployment - it's creation has been postponed to the `AfterDeploy` phase
+icon:icon:fa-star[] Drones with a deployment scoped life cycle are now more tightly connected to the deployment - it's creation has been postponed to the `AfterDeploy` phase
 
-- <i class="icon-star"></i> Some SPI event have been merged/replaced :=
+- icon:icon:fa-star[] Some SPI event have been merged/replaced :=
 
 The following events:
 

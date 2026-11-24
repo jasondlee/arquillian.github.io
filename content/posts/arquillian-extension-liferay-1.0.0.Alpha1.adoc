@@ -31,8 +31,8 @@ It is based on Karaf remote container, so you can use the same configuration pro
 
 To configure your Liferay server you have to:
 * Enable JMX (for example: `-Dcom.sun.management.jmxremote` `-Dcom.sun.management.jmxremote.authenticate=false` `-Dcom.sun.management.jmxremote.port=8099` `-Dcom.sun.management.jmxremote.ssl=false`) in your application server
-* Deploy link:http://aries.apache.org/modules/jmx.html[Aries JMX Extensions] into Liferay Server
-* If you need more configuration options follow link:https://github.com/arquillian/arquillian-container-osgi#remote-container-setup.[these instructions]
+* Deploy https://aries.apache.org/modules/jmx.html[Aries JMX Extensions] into Liferay Server
+* If you need more configuration options follow https://github.com/arquillian/arquillian-container-osgi#remote-container-setup.[these instructions]
 
 In case you are using Liferay Plugins SDK 6.2 CE and tomcat you can use the target "setup-testable-tomcat" to configure tomcat to accept tests.
 
@@ -49,8 +49,8 @@ to your ivy.xml file and you don't need to specify a `Deployment` annotated stat
 In case you need to specify a different BND file for the test archive use @BNDFile annotation to specify it.
 
 You can find examples of use of these here:
-* link:https://github.com/liferay/liferay-apps-content-targeting/tree/master/content-targeting-test[content-targeting-test]
-* link:https://github.com/liferay/liferay-portal/blob/master/modules/portal/portal-json-web-service-extender/test/integration/com/liferay/portal/json/web/service/extender/test/JSONWebServiceTrackerTest.java[JSONWebServiceTrackerTest]
+* https://github.com/liferay/liferay-apps-content-targeting/tree/master/content-targeting-test[content-targeting-test]
+* https://github.com/liferay/liferay-portal/blob/master/modules/portal/portal-json-web-service-extender/test/integration/com/liferay/portal/json/web/service/extender/test/JSONWebServiceTrackerTest.java[JSONWebServiceTrackerTest]
 
 Just notice that package name changes have occurred since the publication of these examples.
 
@@ -58,6 +58,6 @@ Just notice that package name changes have occurred since the publication of the
 
 Just the same as BND generator this extension allows you to create tests without having to specify a `Deployment` static method. Test archive will be generated based on your pom.xml.
 
-This extension is independent of the container. You can even link:https://www.liferay.com/web/manuel.delapenya/blog[configure it to use Tomcat] to accept tests for legacy plugins.
+This extension is independent of the container. You can even https://www.liferay.com/web/manuel.delapenya/blog[configure it to use Tomcat] to accept tests for legacy plugins.
 
-More examples usage can be found in the link:https://github.com/kameshsampath/liferay-arquillian-showcase.[showcase]
+More examples usage can be found in the https://github.com/kameshsampath/liferay-arquillian-showcase.[showcase]

@@ -91,4 +91,4 @@ public void someTest() {
     Assert.assertTrue(true);
 }
 ----
-How to use these extensions in depth is described in the exhaustive link:https://github.com/arquillian/arquillian-governor/blob/master/README.adoc.[readme]
+How to use these extensions in depth is described in the exhaustive https://github.com/arquillian/arquillian-governor/blob/master/README.adoc.[readme]

@@ -6,11 +6,11 @@ author: mojavelinux
 tags: [ announcement, mission, roadmap, testing ]
 link: /blog/2012/04/10/arquillian-first-stable-release/
 ---
-image::/images/blog/celebration-ike.jpg[] Red Hat, Inc. and the JBoss Community today announced the 1.0.0.Final release of link:http://arquillian.org,[Arquillian] its award-winning testing platform built to run on the Java Virtual Machine (JVM). Arquillian substantially reduces the effort required to write and execute Java middleware integration and functional tests. It even enables test engineers to address scenarios previously considered untestable or too expensive to test.
+image::/images/blog/celebration-ike.jpg[] Red Hat, Inc. and the JBoss Community today announced the 1.0.0.Final release of https://arquillian.org,[Arquillian] its award-winning testing platform built to run on the Java Virtual Machine (JVM). Arquillian substantially reduces the effort required to write and execute Java middleware integration and functional tests. It even enables test engineers to address scenarios previously considered untestable or too expensive to test.
 
-The Arquillian project is led by link:https://github.com/aslak[Aslak Knutsen] and has received contributions from over 100 link:/community/contributors[contributors and community members] (between Arquillian and ShrinkWrap combined). At the JavaOne 2011 conference, Arquillian link:/blog/2011/10/02/arquillian-wins-a-duke-choice-award[received the Duke's Choice Award] for innovation in integration testing.
+The Arquillian project is led by https://github.com/aslak[Aslak Knutsen] and has received contributions from over 100 link:/community/contributors[contributors and community members] (between Arquillian and ShrinkWrap combined). At the JavaOne 2011 conference, Arquillian link:/blog/2011/10/02/arquillian-wins-a-duke-choice-award[received the Duke's Choice Award] for innovation in integration testing.
 
-The 1.0.0.Final release of link:/modules/drone-extension,[Arquillian Drone] a key add-on to the platform, is included in this release. Final versions of select container adapters will be released later in the week. link:http://jboss.org/shrinkwrap,[ShrinkWrap] a central component of Arquillian, announced its 1.0.0.Final release last week.
+The 1.0.0.Final release of link:/modules/drone-extension,[Arquillian Drone] a key add-on to the platform, is included in this release. Final versions of select container adapters will be released later in the week. https://jboss.org/shrinkwrap,[ShrinkWrap] a central component of Arquillian, announced its 1.0.0.Final release last week.
 
 === Mission and History
 
@@ -76,8 +76,8 @@ Arquillian’s extensibility is reflected in its growing ecosystem of extensions
 
 === Availability
 
-The Arquillian platform and extensions are available in the link:http://search.maven.org[Maven Central] and link:https://repository.jboss.org/nexus[JBoss Community] artifact repositories. The Arquillian libraries are typically added to the test suite of a project using a dependency management tool such as Apache Maven or Apache Ivy. Instructions for setting up Arquillian in your project and writing Arquillian tests are covered in the newly-minted link:/guides.[Arquillian Guides]
+The Arquillian platform and extensions are available in the https://search.maven.org[Maven Central] and https://repository.jboss.org/nexus[JBoss Community] artifact repositories. The Arquillian libraries are typically added to the test suite of a project using a dependency management tool such as Apache Maven or Apache Ivy. Instructions for setting up Arquillian in your project and writing Arquillian tests are covered in the newly-minted link:/guides.[Arquillian Guides]
 
 Arquillian is released under the Apache License, v2.0, an OSI-approved open source software license.
 
-For more information and updates about the Arquilian project, follow the link:/blog[Arquillian project blog] and circle the link:https://plus.google.com/b/100660127586085393031.[Arquillian project on Google+]
+For more information and updates about the Arquilian project, follow the link:/blog[Arquillian project blog] and circle the https://plus.google.com/b/100660127586085393031.[Arquillian project on Google+]

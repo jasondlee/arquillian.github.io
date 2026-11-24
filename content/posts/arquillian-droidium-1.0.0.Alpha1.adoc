@@ -107,7 +107,7 @@ The web plugin for the Droidium container enables you to test your web applicati
 
 === See it in action
 
-There is lot of example projects which tests various scenarios that deals with Android testing. They can be foundin the link:https://github.com/arquillian/arquillian-droidium[project repository] in link:https://github.com/arquillian/arquillian-droidium/tree/master/tests[the tests directory]
+There is lot of example projects which tests various scenarios that deals with Android testing. They can be foundin the https://github.com/arquillian/arquillian-droidium[project repository] in https://github.com/arquillian/arquillian-droidium/tree/master/tests[the tests directory]
 
 === Next release is comming soon
 

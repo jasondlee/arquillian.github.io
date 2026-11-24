@@ -39,6 +39,6 @@ The number of dependencies drops from _*318*_ to just *28*! That should save you
 ----
 To make a long story short, the JBoss AS team publishes a stack POM (i.e., BOM) to identify all the dependencies used in JBoss AS. The client POM is a little too well linked and ends up depending on JBoss AS itself somewhere down the line. As you can imagine, this pulls in a lot of transitive dependencies.
 ----
-The profile service client POM is a trimmed down version that grabs only the libraries needed for communicating with a remote (standalone) JBoss AS instance using the `DeploymentManager`, which is accessed via the link:http://anonsvn.jboss.org/repos/jbossas/projects/profileservice/tags/0.2.2/core/src/main/java/org/jboss/profileservice/.[ProfileService]
+The profile service client POM is a trimmed down version that grabs only the libraries needed for communicating with a remote (standalone) JBoss AS instance using the `DeploymentManager`, which is accessed via the https://anonsvn.jboss.org/repos/jbossas/projects/profileservice/tags/0.2.2/core/src/main/java/org/jboss/profileservice/.[ProfileService]
 ----
 Cut the internet a break and update your POM today 🙂

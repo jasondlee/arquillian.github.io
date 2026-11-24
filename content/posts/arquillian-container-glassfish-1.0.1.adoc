@@ -10,7 +10,7 @@ h3(highlights). Some of the highlights in this release
 
 ==== Ability to define wait time before connecting to the container
 
-In some cases you might want to define wait time before trying to connect to the GlassFish container. For this purpose we have introduce simple configuration. Thanks  link:https://github.com/ankathur[Ankur Kathuria] for helping out.
+In some cases you might want to define wait time before trying to connect to the GlassFish container. For this purpose we have introduce simple configuration. Thanks  https://github.com/ankathur[Ankur Kathuria] for helping out.
 
 arquillian.xml
 
@@ -29,4 +29,4 @@ p.
 
 ==== Minor bug fixes
 
-Thanks to  link:https://github.com/mirko-lelansky[Mirko Lelansky] we have improved usage of GlassFish CLI.
+Thanks to  https://github.com/mirko-lelansky[Mirko Lelansky] we have improved usage of GlassFish CLI.

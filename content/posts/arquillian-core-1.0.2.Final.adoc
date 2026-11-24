@@ -28,7 +28,7 @@ Using environment variables in `arquillian.xml` is now possible via the property
 ----
 
 Ever run into this exception? "UnsupportedOperationException: Multiple WebArchives found in X.ear. Can not determine which to enrich."
-The exception happens when the `Servlet Protocol` in Arquillian attempts to enrich an `EnterpriseArchive` for `in-container` testing, but multiple `WebArchives` were found in the Deployment, and it can't determine which you want to test. With the help of link:https://github.com/robertpanzer[Robert Panzer] this is now supported. You can give a `Protocol` a hint to which `Archive` is under test by using the new `Testable.archiveToTest(Archive)` method.
+The exception happens when the `Servlet Protocol` in Arquillian attempts to enrich an `EnterpriseArchive` for `in-container` testing, but multiple `WebArchives` were found in the Deployment, and it can't determine which you want to test. With the help of https://github.com/robertpanzer[Robert Panzer] this is now supported. You can give a `Protocol` a hint to which `Archive` is under test by using the new `Testable.archiveToTest(Archive)` method.
 
 [source]
 ----

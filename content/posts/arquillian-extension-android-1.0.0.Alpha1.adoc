@@ -13,7 +13,7 @@ When testing your application, you can then easily switch between desktop and mo
 
 ==== How to use it?
 
-First, download the Android SDK from link:http://developer.android.com/sdk/index.html[developer.android.com] and point the ANDROID_HOME system variable to the directory where you extracted the SDK. You can then update and install specific SDK versions by running the `android` command.
+First, download the Android SDK from https://developer.android.com/sdk/index.html[developer.android.com] and point the ANDROID_HOME system variable to the directory where you extracted the SDK. You can then update and install specific SDK versions by running the `android` command.
 
 Next, add Android extension to dependencies. This depchain will add both Arquillian Android and Android Drone extensions.
 
@@ -36,7 +36,7 @@ _Note: Make sure you do *NOT* have the Arquillian Drone Selenium Server on class
     <property name="skip">true</property>
 </extension>
 ----
-Download the Android Server APK to be installed to you mobile device from link:http://code.google.com/p/selenium/downloads/list.[code.google.com] Use *android-server-2.6.0.apk* for devices including Android 2.3.4, latest version for Android 3.0 and newer.
+Download the Android Server APK to be installed to you mobile device from https://code.google.com/p/selenium/downloads/list.[code.google.com] Use *android-server-2.6.0.apk* for devices including Android 2.3.4, latest version for Android 3.0 and newer.
 
 Set up WebDriver in arquillian.xml
 

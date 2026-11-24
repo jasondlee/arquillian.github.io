@@ -12,7 +12,7 @@ I’m really proud for all the fixes which you submitted and, as I promised, we 
 
 === Container Compatibility
 
-Thanks to the Arquillian Container adapters, it was pretty easy to setup container compatibility tests. You can see the results on link:https://arquillian.ci.cloudbees.com/view/Containers/job/Arquillian-Extension-Warp-Containers/[Jenkins CloudBees instance]
+Thanks to the Arquillian Container adapters, it was pretty easy to setup container compatibility tests. You can see the results on https://arquillian.ci.cloudbees.com/view/Containers/job/Arquillian-Extension-Warp-Containers/[Jenkins CloudBees instance]
 
 If you are missing support for your favorite container, speak up and we will add the desired configuration to the matrix!
 

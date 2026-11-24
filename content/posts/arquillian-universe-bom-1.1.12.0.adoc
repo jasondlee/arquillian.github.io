@@ -10,7 +10,7 @@ New version of Arquillian Universe 1.1.12.0 has been released!
 
 === What's new
 
-<i class="icon-star"></i> **Version convention**
+icon:icon:fa-star[] **Version convention**
 
 A new version strategy has been defined for Arquillian Universe. Instead of having _alpha_ versions incrementing the number of alpha, new strategy will have following scheme:
 
@@ -18,7 +18,7 @@ With `Arquillian Core 1.1.12` released and no new extensions included in univers
 
 In essence the first three parts of the version corresponds to Arquillian Core that is compatible with current universe. The last section is an increment of universe still being compatible with core but with new/updated extensions.
 
-<i class="icon-star"></i> **Arquillian Cube Kubernetes**
+icon:icon:fa-star[] **Arquillian Cube Kubernetes**
 
 With this release we added Arquillian Cube Kubernetes support.
 

@@ -10,10 +10,10 @@ This is the first release of the Arquillian QUnit extension which aims to automa
 
 === Highlighted Features
 
-- <i class="icon-star"></i> Integration with JUnit :=
+- icon:icon:fa-star[] Integration with JUnit :=
 This means that the extension integrates transparently with the JUnit testing framework and therefore can be easily used in continuous integration environments. Each QUnit test is considered to be a JUnit test. In case of failures, the failed assertions are reported as if it were a JUnit test. =:
 
-- <i class="icon-star"></i> Execute QUnit Test Suites using CLI or from IDE :=
+- icon:icon:fa-star[] Execute QUnit Test Suites using CLI or from IDE :=
 You can execute one or more QUnit Test Suites using CLI or from your favorite IDE using the normal JUnit integration. =:
 
 === Getting Started
@@ -80,8 +80,8 @@ public class ArquillianQUnitTestCase {
 
 You might want to see some showcases:
 
-link:https://github.com/arquillian/arquillian-extension-qunit/tree/master/arquillian-qunit-ftest[Showcase 1] contains a sample example which deploys a REST service along with the QUnit tests.
-link:https://github.com/tolis-e/aerogear-js-cors-jsonp-tests[Showcase 2] shows how to execute QUnit tests on TravisCI
-link:https://github.com/tolis-e/kitchensink-mobile-angularjs-topcoat[Showcase 3] depicts how Arquillian Qunit Extension can be used to test JavaScript code which uses the AngularJS JavaScript MVW framework
+https://github.com/arquillian/arquillian-extension-qunit/tree/master/arquillian-qunit-ftest[Showcase 1] contains a sample example which deploys a REST service along with the QUnit tests.
+https://github.com/tolis-e/aerogear-js-cors-jsonp-tests[Showcase 2] shows how to execute QUnit tests on TravisCI
+https://github.com/tolis-e/kitchensink-mobile-angularjs-topcoat[Showcase 3] depicts how Arquillian Qunit Extension can be used to test JavaScript code which uses the AngularJS JavaScript MVW framework
 
 We look forward to your feedback on this release in our link:#{site.project_space}[community forums] or the #arquillian channel on FreeNode!

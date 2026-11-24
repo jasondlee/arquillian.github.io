@@ -12,7 +12,7 @@ Apart from several bug fixes, this release contains three awesome features.
 
 === Fabric8 Maven Plugin integration
 
-From now you can use link:https://maven.fabric8.io/[fabric8-maven-plugin] to build images and generate k8s/openshift artifacts and let cube use it in your tests.
+From now you can use https://maven.fabric8.io/[fabric8-maven-plugin] to build images and generate k8s/openshift artifacts and let cube use it in your tests.
 
 However you have to configure `fabric8-maven-plugin` using `arquillian.xml` as per your need.
 
@@ -26,9 +26,9 @@ Here's an example:
 ----
 By enabling this property, cube will build images, generate resources using `fabric8-maven-plugin` when running test from `Maven` or `IDE`.
 
-p(info). %User can configure to run `fabric8-maven-plugin` only from `IDE` (not from maven build) by setting property `cube.fmp.build.disable.for.mvn` to `true`. Look link:http://arquillian.org/arquillian-cube/#_fabric8_maven_plugin_integration_with_cube[here] for more configuration options.%
+p(info). %User can configure to run `fabric8-maven-plugin` only from `IDE` (not from maven build) by setting property `cube.fmp.build.disable.for.mvn` to `true`. Look https://arquillian.org/arquillian-cube/#_fabric8_maven_plugin_integration_with_cube[here] for more configuration options.%
 
-Look at complete example link:https://github.com/arquillian/arquillian-cube/tree/master/openshift/ftest-openshift-fabric8-maven-plugin.[here]
+Look at complete example https://github.com/arquillian/arquillian-cube/tree/master/openshift/ftest-openshift-fabric8-maven-plugin.[here]
 
 === Expression Resolver for @RouteUrl
 
@@ -42,10 +42,10 @@ For Example if user is using `RouteURL("${route.name}")` with openshift extensio
     <property name="route.name">my-route</property>
   </extension>
 ----
-then `RouteURL("${route.name}")` resolves to `RouteURL("my-route")`. Look at link:https://github.com/arquillian/arquillian-cube/tree/master/openshift/ftest-openshift-resources-standalone[ftest] for complete example.
+then `RouteURL("${route.name}")` resolves to `RouteURL("my-route")`. Look at https://github.com/arquillian/arquillian-cube/tree/master/openshift/ftest-openshift-resources-standalone[ftest] for complete example.
 
 === Await Strategy - docker_health
 
-Docker has link:https://docs.docker.com/engine/reference/builder/#healthcheck[HEALTHCHECK] instruction to test a container is still working. We have added new Await strategy `docker_health` to wait for container to start working as per `HEALTHCHECK` instruction defined in `Dockerfile`.
+Docker has https://docs.docker.com/engine/reference/builder/#healthcheck[HEALTHCHECK] instruction to test a container is still working. We have added new Await strategy `docker_health` to wait for container to start working as per `HEALTHCHECK` instruction defined in `Dockerfile`.
 
-Many thanks to link:https://github.com/tjamet[Thibault Jamet] for providing implementation of `docker_health` Await strategy.
+Many thanks to https://github.com/tjamet[Thibault Jamet] for providing implementation of `docker_health` Await strategy.

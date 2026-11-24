@@ -9,17 +9,17 @@ tags: [announcement]
 ---
 p(important). %*_Important note_*: This extension was called **Arquillian Pact** before version `1.0.0.Alpha5`, so you should use this name when pulling dependencies from Maven Central.%
 
-This is the first release of Arquillian Pact. This extension provides an integration between Arquillian and link:https://docs.pact.io/.[Pact]
+This is the first release of Arquillian Pact. This extension provides an integration between Arquillian and https://docs.pact.io/.[Pact]
 
-Pact is a framework that provides support for Consumer Driven Contracts testing. You can read more about Consumer Driven Contracts in this interesting link:http://martinfowler.com/articles/consumerDrivenContracts.html[blog post] or in our upcoming book link:https://www.manning.com/books/testing-java-microservices.[Testing Java Microservices]
+Pact is a framework that provides support for Consumer Driven Contracts testing. You can read more about Consumer Driven Contracts in this interesting https://martinfowler.com/articles/consumerDrivenContracts.html[blog post] or in our upcoming book https://www.manning.com/books/testing-java-microservices.[Testing Java Microservices]
 
-Full documentation of the project can be found at link:http://arquillian.org/arquillian-algeron/[http://arquillian.org/arquillian-algeron/]
+Full documentation of the project can be found at https://arquillian.org/arquillian-algeron/[http://arquillian.org/arquillian-algeron/]
 
 === Consumer
 
 First thing to do is to develop the Consumer part of the test. Consumer part of Consumer-Driven Contract defines requirements from the consumer of the API which are then used to develop the client interaction with the API as well as to validate provider implementation.
 
-<i class="icon-star"></i> Dependencies
+icon:icon:fa-star[] Dependencies
 
 [source]
 ----
@@ -39,7 +39,7 @@ First thing to do is to develop the Consumer part of the test. Consumer part of 
 </dependencies>
 ----
 
-<i class="icon-star"></i> Test
+icon:icon:fa-star[] Test
 
 [source]
 ----
@@ -79,7 +79,7 @@ public class ClientGatewayTest {
     }
 }
 
-You can see more examples in the link:https://github.com/arquillian/arquillian-algeron/tree/1.0.0.Alpha1/consumer/.[GitHub repository]
+You can see more examples in the https://github.com/arquillian/arquillian-algeron/tree/1.0.0.Alpha1/consumer/.[GitHub repository]
 
 
 === Provider
@@ -88,10 +88,10 @@ The next thing you need to do is share the contract (aka "pact" file) with Provi
 
 We currently support following locations of the contracts:
 * an arbitrary URL
-* link:https://github.com/bethesque/pact_broker[Pact Broker] - repository of the contracts
+* https://github.com/bethesque/pact_broker[Pact Broker] - repository of the contracts
 * local directory
 
-<i class="icon-star"></i> Dependencies
+icon:icon:fa-star[] Dependencies
 
 [source]
 ----
@@ -108,7 +108,7 @@ We currently support following locations of the contracts:
     <version>3.5.0-beta.1</version>
 </dependency>
 ----
-<i class="icon-star"></i> Test
+icon:icon:fa-star[] Test
 
 [source]
 ----
@@ -141,4 +141,4 @@ public class MyServiceProviderTest {
 
 }
 
-You can see full example in our link:https://github.com/arquillian/arquillian-algeron/tree/1.0.0.Alpha1/provider/.[GitHub repository]
+You can see full example in our https://github.com/arquillian/arquillian-algeron/tree/1.0.0.Alpha1/provider/.[GitHub repository]

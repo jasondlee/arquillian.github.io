@@ -11,6 +11,7 @@ import java.util.List;
 import org.arquillian.website.data.model.IdentityData;
 import org.arquillian.website.data.model.IdentityData.Identity;
 import org.arquillian.website.roq.GeneratedModels.ModulePage;
+import org.arquillian.website.roq.GeneratedModels.NewsItem;
 import org.arquillian.website.roq.GeneratedModels.ReleasePage;
 import org.arquillian.website.roq.GeneratedModels.SiteData;
 
@@ -39,6 +40,7 @@ public final class GeneratedSelection {
                     .forEach(paths::add);
             generated.releases().stream().map(ReleasePage::url).map(GeneratedSelection::select)
                     .forEach(paths::add);
+            generated.news().stream().map(NewsItem::url).map(GeneratedSelection::select).forEach(paths::add);
             identities.identities().stream().map(Identity::url).distinct().map(GeneratedSelection::selectPretty)
                     .forEach(paths::add);
             return new RoqSelection(List.copyOf(paths));

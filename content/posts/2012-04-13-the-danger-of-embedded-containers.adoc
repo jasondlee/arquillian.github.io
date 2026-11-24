@@ -20,9 +20,9 @@ As with all things, there are exceptions to the rule. If the code really _should
 
 === Examples
 
-See link:https://community.jboss.org/message/729776[this thread] in the Seam 3 forums for an example where the Embedded GlassFish container was acting more of a hindrence than a help. The thread includes the steps I took to get a *(greenbar)green bar* using a different GlassFish container adapter.
+See https://community.jboss.org/message/729776[this thread] in the Seam 3 forums for an example where the Embedded GlassFish container was acting more of a hindrence than a help. The thread includes the steps I took to get a *(greenbar)green bar* using a different GlassFish container adapter.
 
-link:https://github.com/myfear[Markus Eisele] identifies another hazard. He points out in a link:http://blog.eisele.net/2012/01/arquillian-with-netbeans-glassfish_18.html[recent blog post] that testing JPA using Embedded GlassFish is problematic because JPA weaving (in EclipseLink) does not occur:
+https://github.com/myfear[Markus Eisele] identifies another hazard. He points out in a https://blog.eisele.net/2012/01/arquillian-with-netbeans-glassfish_18.html[recent blog post] that testing JPA using Embedded GlassFish is problematic because JPA weaving (in EclipseLink) does not occur:
 
 [quote]
 ____

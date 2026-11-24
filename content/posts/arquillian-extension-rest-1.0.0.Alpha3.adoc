@@ -6,7 +6,7 @@ link: /blog/2014/07/02/arquillian-extension-rest-1-0-0-Alpha3/
 title: Arquillian Extension Rest 1 0 0 Alpha3
 tags: [announcement]
 ---
-- <i class="icon-star"></i> Support for Jersey as Rest-Client implementation :=
+- icon:icon:fa-star[] Support for Jersey as Rest-Client implementation :=
 
 If you want to use Jersey as the backing framework for Rest-Client you can include the new artifact `arquillian-rest-client-impl-jersey`
 
@@ -21,7 +21,7 @@ If you want to use Jersey as the backing framework for Rest-Client you can inclu
 Additional you need to add the dependencies on the Jersey version you would like to use.
 =:
 
-- <i class="icon-star"></i> Support for injection of `WebTarget` in `Test` :=
+- icon:icon:fa-star[] Support for injection of `WebTarget` in `Test` :=
 
 [source]
 ----
@@ -38,7 +38,7 @@ The `WebTarget` will be pre initialized with the web application base URL.
 
 =:
 
-- <i class="icon-star"></i> Support for `Header` and `Headers` on `Test` :=
+- icon:icon:fa-star[] Support for `Header` and `Headers` on `Test` :=
 
 [source]
 ----

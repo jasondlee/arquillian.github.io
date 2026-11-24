@@ -26,12 +26,12 @@ So, there is no change for the user in the usage - it now just does what the use
 
 === Significant additions since the last final release 2.1.1:
 
-<i class="icon-star"></i> Gradle importer
-<i class="icon-star"></i> List resolution
-<i class="icon-star"></i> MavenCoordinates as output
-<i class="icon-star"></i> Better cooperation of MavenImporter and IDEs
-<i class="icon-star"></i> Upgrade to Aether 1.0.0.v20140518
-<i class="icon-star"></i> Upgrade to Maven 3.2.5
+icon:icon:fa-star[] Gradle importer
+icon:icon:fa-star[] List resolution
+icon:icon:fa-star[] MavenCoordinates as output
+icon:icon:fa-star[] Better cooperation of MavenImporter and IDEs
+icon:icon:fa-star[] Upgrade to Aether 1.0.0.v20140518
+icon:icon:fa-star[] Upgrade to Maven 3.2.5
 
 And many other bugfixes and feature requests. For more information see the release notes of the preceding alpha releases.
 

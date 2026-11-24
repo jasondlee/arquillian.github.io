@@ -58,7 +58,7 @@ public class AeroGearTestCase {
 
 }
 
-To see a full example of the Aerogear TODO demo app tested using Arquillian Droidium check out link:https://github.com/kpiwko/arquillian-safari/blob/master/arquillian-droidium-scenario/src/test/java/org/arquillian/droidium/openblend/AeroGearTestCase.java.[this repository]
+To see a full example of the Aerogear TODO demo app tested using Arquillian Droidium check out https://github.com/kpiwko/arquillian-safari/blob/master/arquillian-droidium-scenario/src/test/java/org/arquillian/droidium/openblend/AeroGearTestCase.java.[this repository]
 
 p(info). %Don't know what `Page Fragments` are? You might want to read this blog post: link:/blog/2012/09/19/introducting-arquillian-graphene-page-fragments/%[Introducing Arquillian Graphene Page Fragments]
 

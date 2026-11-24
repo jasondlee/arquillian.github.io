@@ -103,6 +103,6 @@ Some changes:
 
 Big thanks to the link:space://arquillian[Arquillian] and link:space://shrinkwrap[ShrinkWrap] community for helping us with this release!
 
-A extra goes out to, link:https://github.com/kpiwko[Karel Piwko] for Arquillian Drone, link:https://github.com/lightguard[Jason Porter] for the GlassFish Remote 3.1 container and link:https://github.com/dallen6[David R Allen] for other random issues.
+A extra goes out to, https://github.com/kpiwko[Karel Piwko] for Arquillian Drone, https://github.com/lightguard[Jason Porter] for the GlassFish Remote 3.1 container and https://github.com/dallen6[David R Allen] for other random issues.
 
-[ link:https://issues.jboss.org/browse/ARQ[Issues] | Javadoc: link:http://docs.jboss.org/arquillian/api/1.0.0.Alpha5/,[API] link:http://docs.jboss.org/arquillian/spi/1.0.0.Alpha5/[SPI] | link:http://docs.jboss.org/arquillian/reference/1.0.0.Alpha5/en-US/html_single[Reference Guide] | link:https://jira.jboss.org/jira/secure/ReleaseNote.jspa?projectId=12310885&styleName=Html&version=12316143[Release Notes] | link:https://repository.jboss.org/nexus/content/groups/public/org/jboss/arquillian/[Maven artifacts] ]
+[ https://issues.jboss.org/browse/ARQ[Issues] | Javadoc: https://docs.jboss.org/arquillian/api/1.0.0.Alpha5/,[API] https://docs.jboss.org/arquillian/spi/1.0.0.Alpha5/[SPI] | https://docs.jboss.org/arquillian/reference/1.0.0.Alpha5/en-US/html_single[Reference Guide] | https://jira.jboss.org/jira/secure/ReleaseNote.jspa?projectId=12310885&styleName=Html&version=12316143[Release Notes] | https://repository.jboss.org/nexus/content/groups/public/org/jboss/arquillian/[Maven artifacts] ]

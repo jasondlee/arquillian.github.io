@@ -11,10 +11,10 @@ This is the first release of the Arquillian Guice extension. We're bringing the 
 
 h3(highlights). Some of the highlights in this release
 
-- <i class="icon-star"></i> Dependency injection :=
+- icon:icon:fa-star[] Dependency injection :=
 Using this extension setting up a Guice test becomes pretty simple, allowing you to inject all Guice managed dependencies directly into the test case. =:
 
-- <i class="icon-star"></i> Built in Guice deployer :=
+- icon:icon:fa-star[] Built in Guice deployer :=
 With the help of this extension you don't need to add Guice to your deployments manually, the extension will take care of that for you. =:
 
 There are two ways of enabling Guice injection in an Arquillian test case:

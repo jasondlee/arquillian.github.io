@@ -10,8 +10,8 @@ image::/images/blog/drone_400.png[]
 
 === Chrome options
 
-This release brings you a possibility to set chrome options for a `chromeDriver` through your `arquillian.xml` file. You can find all possible options that can be set on this link:https://sites.google.com/a/chromium.org/chromedriver/capabilities.[web page]
-The process of setting options uses a link:https://seleniumhq.github.io/selenium/docs/api/java/org/openqa/selenium/chrome/ChromeOptions.html[ChromeOptions class] which means that the parameter names (used in `arquillian.xml`) are tightly coupled with the names of the set/add methods defined in the class. It is expected that the name of each parameter consists of:
+This release brings you a possibility to set chrome options for a `chromeDriver` through your `arquillian.xml` file. You can find all possible options that can be set on this https://sites.google.com/a/chromium.org/chromedriver/capabilities.[web page]
+The process of setting options uses a https://seleniumhq.github.io/selenium/docs/api/java/org/openqa/selenium/chrome/ChromeOptions.html[ChromeOptions class] which means that the parameter names (used in `arquillian.xml`) are tightly coupled with the names of the set/add methods defined in the class. It is expected that the name of each parameter consists of:
 <pre>"chrome" + (name of the set/add method of `ChromeOption` class without first three chars)</pre> the whole string should be in camel case. For example, in case of an option *args* which is coupled with the method <a href="https://seleniumhq.github.io/selenium/docs/api/java/org/openqa/selenium/chrome/ChromeOptions.html#addArguments-java.util.List-">`addArguments`</a>, the parameter should look like this:
 <pre style='color:#000000;background:#ffffff;'><span style='color:#000080; '>&lt;</span><span style='color:#000080; '>property</span> <span style='color:#074726; '>name</span><span style='color:#0000ff; '>=</span><span style='color:#0000e6; '>"</span><span style='color:#0000e6; '>chromeArguments</span><span style='color:#0000e6; '>"</span><span style='color:#000080; '>></span><code>--first-argument --second-argument</code><span style='color:#000080; '>&lt;/</span><span style='color:#000080; '>property</span><span style='color:#000080; '>></span>
 </pre>
@@ -43,7 +43,7 @@ If you struggle with passing required chrome options through the `arquillian.xml
 
 === Firefox 48
 
-Since Mozilla has changed the internals of Firefox we strongly recommend to use new link::https://github.com/mozilla/geckodriver,[geckodriver] as the community one is not compatible anymore. This applies for to all Firefox versions starting from 48. The gecko drivers can be downloaded link:https://github.com/mozilla/geckodriver/releases.[here]
+Since Mozilla has changed the internals of Firefox we strongly recommend to use new link::https://github.com/mozilla/geckodriver,[geckodriver] as the community one is not compatible anymore. This applies for to all Firefox versions starting from 48. The gecko drivers can be downloaded https://github.com/mozilla/geckodriver/releases.[here]
 
 This Drone release partially supports these changes. By partially we mean you haved to download the geckodriver manually and specify a path to the driver using a parameter `firefoxDriverBinary` there in your `arquillian.xml` file:
 <pre style='color:#000000;background:#ffffff;'><span style='color:#000080; '>&lt;</span><span style='color:#000080; '>property</span> <span style='color:#074726; '>name</span><span style='color:#0000ff; '>=</span><span style='color:#0000e6; '>"</span><span style='color:#0000e6; '>firefoxDriverBinary</span><span style='color:#0000e6; '>"</span><span style='color:#000080; '>></span><code>/path/to/your/driver/binary</code><span style='color:#000080; '>&lt;/</span><span style='color:#000080; '>property</span><span style='color:#000080; '>></span>

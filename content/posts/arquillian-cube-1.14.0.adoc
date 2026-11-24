@@ -10,7 +10,7 @@ We are delighted to announce a new version of Arquillian Cube 1.14.0 with a bunc
 
 === What's new
 
-<i class="icon-star"></i> **Istio  Support**
+icon:icon:fa-star[] **Istio  Support**
 
 We have added Istio support so you can annotate your class with `IstioResource` to apply an Istio resource. Alternatively, if you prefer using programmatic way we have provided `IstioAssistant`. To use it you need to import following dependency:
 
@@ -25,13 +25,13 @@ We have added Istio support so you can annotate your class with `IstioResource` 
 ----
 Same dependency can be used either with Kubernetes or OpenShift.
 
-link:https://github.com/arquillian/arquillian-cube/tree/master/openshift/ftest-istio-openshift[Here] you can see a full example.
+https://github.com/arquillian/arquillian-cube/tree/master/openshift/ftest-istio-openshift[Here] you can see a full example.
 
-<i class="icon-star"></i> **Allow OpenShift Template to use resources on classpath**
+icon:icon:fa-star[] **Allow OpenShift Template to use resources on classpath**
 
 You can define OpenShift Templates as classpath resources using `classpath:` protocol. `Template(url = "classpath:hello-template.yaml")`
 
-<i class="icon-star"></i> **Create OpenShift Template DSL for OpenShiftAssistant**
+icon:icon:fa-star[] **Create OpenShift Template DSL for OpenShiftAssistant**
 
 We have added a new capability to `OpenShiftAssistant` so you can apply OpenShift Templates programmatically.
 
@@ -42,13 +42,13 @@ openShiftAssistant
     .parameter("RESPONSE", "Hello from Arquillian Template")
 .deploy();
 ----
-You can see a full example at link:https://github.com/arquillian/arquillian-cube/tree/master/openshift/ftest-openshift-assistant-template[OpenShiftAssistant Template creation]
+You can see a full example at https://github.com/arquillian/arquillian-cube/tree/master/openshift/ftest-openshift-assistant-template[OpenShiftAssistant Template creation]
 
-<i class="icon-star"></i> **Add `Template` annotation in test method scope**
+icon:icon:fa-star[] **Add `Template` annotation in test method scope**
 
 Now you can use `Template` at the method level, so the template is applied before executing the test method and everything applied from that template removed after the test is finished.
 
-<i class="icon-star"></i> **Simplify dependencies for standalone mode**
+icon:icon:fa-star[] **Simplify dependencies for standalone mode**
 
 With this version we have added three new dependencies which simplify the usage of Cube. Since almost all tests written in Cube are using `arquillian-standalone` mode, instead of having to define both `arquillian-standalone` and `arquillian-cube`, we created a starter dependency which registers both.
 

@@ -148,7 +148,7 @@ Thanks all the people who helped to test migration (Jan Papousek, Karel Piwko), 
 
 === Project Links
 
-* link:https://community.jboss.org/wiki/ArquillianGraphene[Home page]
-* link:https://github.com/arquillian/arquillian-graphene[Source code]
-* link:https://docs.jboss.org/author/display/ARQGRA[Documentation]
-* link:https://issues.jboss.org/browse/ARQGRA[Issue tracker]
+* https://community.jboss.org/wiki/ArquillianGraphene[Home page]
+* https://github.com/arquillian/arquillian-graphene[Source code]
+* https://docs.jboss.org/author/display/ARQGRA[Documentation]
+* https://issues.jboss.org/browse/ARQGRA[Issue tracker]

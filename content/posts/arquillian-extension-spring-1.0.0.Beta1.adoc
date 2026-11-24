@@ -10,8 +10,8 @@ The first Beta release of the Arquillian Spring extension is here.
 
 h3(highlights). Some of the highlights in this release
 
-<i class="icon-star"></i> Client side application context registration
-<i class="icon-star"></i> Spring transaction support
+icon:icon:fa-star[] Client side application context registration
+icon:icon:fa-star[] Spring transaction support
 
 === Client side tests with Spring
 

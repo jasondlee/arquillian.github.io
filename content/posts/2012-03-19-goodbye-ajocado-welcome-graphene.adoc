@@ -54,7 +54,7 @@ Thank you all who participated in choosing new name, renaming and migration test
 
 === Project Links
 
-* link:https://community.jboss.org/wiki/ArquillianGraphene[Home page]
-* link:https://github.com/arquillian/arquillian-graphene[Source code]
-* link:https://docs.jboss.org/author/display/ARQGRA/Home[Documentation]
-* link:https://issues.jboss.org/browse/ARQGRA[Issue tracker]
+* https://community.jboss.org/wiki/ArquillianGraphene[Home page]
+* https://github.com/arquillian/arquillian-graphene[Source code]
+* https://docs.jboss.org/author/display/ARQGRA/Home[Documentation]
+* https://issues.jboss.org/browse/ARQGRA[Issue tracker]

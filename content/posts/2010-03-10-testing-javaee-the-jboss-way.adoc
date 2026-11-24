@@ -6,7 +6,7 @@ author: pmuir
 tags: [testing, mission, roadmap, announcement]
 link: /blog/2010/03/10/testing-javaee-the-jboss-way/
 ---
-Recently, we have been working hard on a solution to improve the testability of link:http://in.relation.to/Bloggers/YouShouldUpgradeToJavaEE6[Java EE], and particularly link:http://www.jboss.org/jbossas/[JBoss AS]. I am pleased to say that a critical piece of the puzzle, link:http://arquillian.org[Arquillian], is now available. Congratulations to Aslak and the Arquillian team for releasing the first alpha of Arquillian!
+Recently, we have been working hard on a solution to improve the testability of https://in.relation.to/Bloggers/YouShouldUpgradeToJavaEE6[Java EE], and particularly https://www.jboss.org/jbossas/[JBoss AS]. I am pleased to say that a critical piece of the puzzle, https://arquillian.org[Arquillian], is now available. Congratulations to Aslak and the Arquillian team for releasing the first alpha of Arquillian!
 
 [quote]
 ____
@@ -28,24 +28,24 @@ To avoid introducing unnecessary complexity into the developer's build environme
 [.text-right]
 _The Arquillian Mission Statement_
 
-The first alpha release of Arquillian supports link:http://www.jboss.org/jbossas/[JBoss AS] (remote deployments), link:http://glassfish.dev.java.net/[GlassFish] (embedded deployments), link:https://docs.jboss.org/weld/reference/1.0.0/en-US/html/environments.html#d0e5064[Weld SE] (embedded deployments), and link:http://openejb.apache.org/[OpenEJB] (embedded deployments). You can also inject beans and components using `@Resource` or `@Inject` into test cases.
+The first alpha release of Arquillian supports https://www.jboss.org/jbossas/[JBoss AS] (remote deployments), https://glassfish.dev.java.net/[GlassFish] (embedded deployments), https://docs.jboss.org/weld/reference/1.0.0/en-US/html/environments.html#d0e5064[Weld SE] (embedded deployments), and https://openejb.apache.org/[OpenEJB] (embedded deployments). You can also inject beans and components using `@Resource` or `@Inject` into test cases.
 
-We will add supported containers in future releases. If you want to see your favorite container on the list, link:http://community.jboss.org/en/arquillian[join our community]. We also plan to add more convention over configuration, meaning you will only need to specify a single deployment and reuse it in all your test cases. Aslak has written more about future ideas in a link:/blog/2010/03/11/arquillian-1-alpha-1-released[follow-up blog entry] announcing the 1.0.0 Alpha 1 release.
+We will add supported containers in future releases. If you want to see your favorite container on the list, https://community.jboss.org/en/arquillian[join our community]. We also plan to add more convention over configuration, meaning you will only need to specify a single deployment and reuse it in all your test cases. Aslak has written more about future ideas in a link:/blog/2010/03/11/arquillian-1-alpha-1-released[follow-up blog entry] announcing the 1.0.0 Alpha 1 release.
 
 We are strong believers in writing tests which actually test business logic in the environment where it will run, rather than introducing mocked objects which may behave differently. While unit testing is important, it does not ensure the correctness of two objects which interact with each other.
 
-With the help of the link:http://jboss.org/shrinkwrap[ShrinkWrap] project, Arquillian gives you the ability to create micro-deployments around your tests. Micro-deployments are contained subsections of your application logic, giving you control over the level of integration testing.
+With the help of the https://jboss.org/shrinkwrap[ShrinkWrap] project, Arquillian gives you the ability to create micro-deployments around your tests. Micro-deployments are contained subsections of your application logic, giving you control over the level of integration testing.
 
-We also know you need a convenient way to run tests quickly, which is why we are getting link:http://community.jboss.org/docs/DOC-13843[JBoss Embedded AS] in shape. Embedded AS offers the potential to bootstrap JBoss AS inside the same JVM when you run your test, making it easy to debug. Embedded AS support did not make this release, but we will push it out as soon as it is ready.
+We also know you need a convenient way to run tests quickly, which is why we are getting https://community.jboss.org/docs/DOC-13843[JBoss Embedded AS] in shape. Embedded AS offers the potential to bootstrap JBoss AS inside the same JVM when you run your test, making it easy to debug. Embedded AS support did not make this release, but we will push it out as soon as it is ready.
 
-Testing your components and services gets you a long way, but you will nearly always want to test your presentation tier as well. Frameworks like link:http://www.jboss.org/jsfunit[JSFUnit] and link:http://seleniumhq.org/[Selenium] allow you to exercise the workflows your users will use. Support for both frameworks is planned, as well as support for link:http://community.jboss.org/docs/DOC-14882[Mock JSF Objects].
+Testing your components and services gets you a long way, but you will nearly always want to test your presentation tier as well. Frameworks like https://www.jboss.org/jsfunit[JSFUnit] and https://seleniumhq.org/[Selenium] allow you to exercise the workflows your users will use. Support for both frameworks is planned, as well as support for https://community.jboss.org/docs/DOC-14882[Mock JSF Objects].
 
-If you are worried that Arquillian requires build-script wizardry, let us surprise you again! Running these tests from within the IDE is a key goal of Arquillian and the key to a rapid development cycle. Arquillian requires no build wizardry. Check out the link:http://docs.jboss.org/arquillian/reference/1.0.0.Alpha1/en-US/html_single[documentation] and give it a try today.
+If you are worried that Arquillian requires build-script wizardry, let us surprise you again! Running these tests from within the IDE is a key goal of Arquillian and the key to a rapid development cycle. Arquillian requires no build wizardry. Check out the https://docs.jboss.org/arquillian/reference/1.0.0.Alpha1/en-US/html_single[documentation] and give it a try today.
 
-* link:https://issues.jboss.org/browse/ARQ[Issues]
-* link:http://docs.jboss.org/arquillian/api/1.0.0.Alpha1/[API]
-* link:http://docs.jboss.org/arquillian/spi/1.0.0.Alpha1/[SPI]
-* link:http://docs.jboss.org/arquillian/reference/1.0.0.Alpha1/en-US/html_single[Reference Guide]
-* link:https://jira.jboss.org/jira/secure/ReleaseNote.jspa?projectId=12310885&styleName=Html&version=12313950[Release Notes]
+* https://issues.jboss.org/browse/ARQ[Issues]
+* https://docs.jboss.org/arquillian/api/1.0.0.Alpha1/[API]
+* https://docs.jboss.org/arquillian/spi/1.0.0.Alpha1/[SPI]
+* https://docs.jboss.org/arquillian/reference/1.0.0.Alpha1/en-US/html_single[Reference Guide]
+* https://jira.jboss.org/jira/secure/ReleaseNote.jspa?projectId=12310885&styleName=Html&version=12313950[Release Notes]
 
-_This post was syndicated from in.relation.to. See the link:http://in.relation.to/Bloggers/TestingJavaEETheJBossWay[original blog entry] to view older comments._
+_This post was syndicated from in.relation.to. See the https://in.relation.to/Bloggers/TestingJavaEETheJBossWay[original blog entry] to view older comments._

@@ -10,7 +10,7 @@ New version of Arquillian Cube 1.0.0.Alpha20 has been released with one handy ne
 
 === What's new
 
-<i class="icon-star"></i> **Arquillian Cube Container Object DSL**
+icon:icon:fa-star[] **Arquillian Cube Container Object DSL**
 
 A new option to start/stop containers is based on a generic container object provided by Arquillian Cube to define cube instances.
 

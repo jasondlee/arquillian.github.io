@@ -10,10 +10,10 @@ This is the first release of the Arquillian REST extension.
 
 At the moment it consist of two complementary parts:
 
-- <i class="icon-star"></i> REST client :=
+- icon:icon:fa-star[] REST client :=
 Simplifies writing the client side of testing REST services =:
 
-- <i class="icon-star"></i> Warp REST extension :=
+- icon:icon:fa-star[] Warp REST extension :=
 An extension, that with a bit of magic allows you to intercept the state of the Service prior or after to it's execution =:
 
 === REST client
@@ -60,7 +60,7 @@ public class RestClientTestCase {
   }
 }
 
-For more examples on how to use these extensions and quickly get started with development you can take a look at the link:https://github.com/arquillian/arquillian-extension-rest/tree/master/rest-client/ftest[integration tests] that are part of project source code.
+For more examples on how to use these extensions and quickly get started with development you can take a look at the https://github.com/arquillian/arquillian-extension-rest/tree/master/rest-client/ftest[integration tests] that are part of project source code.
 
 === Warp REST
 
@@ -110,6 +110,6 @@ public void testStockGetWarp() {
   });
 }
 
-For more examples on how to use these extensions and quickly get started with development you can take a look at the link:https://github.com/arquillian/arquillian-extension-rest/tree/master/warp-rest/ftest[integration tests] that are part of the projects source code.
+For more examples on how to use these extensions and quickly get started with development you can take a look at the https://github.com/arquillian/arquillian-extension-rest/tree/master/warp-rest/ftest[integration tests] that are part of the projects source code.
 
 We look forward to hearing your feedback about this release in the link:#{site.project_space}![community forums]

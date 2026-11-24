@@ -9,15 +9,15 @@ tags: [announcement]
 ---
 After quite a while we are happy to announce new version of Arquillian Persistence Extension with anticipated fixes and improvements.
 
-Big thanks go to link:https://github.com/sbodomerle,[Sándor Bodó-Merle] link:https://github.com/mgraciano,[Michel Graciano] link:https://github.com/masao-kunii,[Masao Kunii] link:https://github.com/kumm[kumm] and link:https://github.com/jmnarloch[Jakub Narloch] for their contributions as well as all users who gave us feedback on the community forums.
+Big thanks go to https://github.com/sbodomerle,[Sándor Bodó-Merle] https://github.com/mgraciano,[Michel Graciano] https://github.com/masao-kunii,[Masao Kunii] https://github.com/kumm[kumm] and https://github.com/jmnarloch[Jakub Narloch] for their contributions as well as all users who gave us feedback on the community forums.
 
 === Some of the highlights in this release
 
-- <i class="icon-star"></i> SQL script handling improvements :=
+- icon:icon:fa-star[] SQL script handling improvements :=
 SQL script handling has been significantly improved. It not only has improved performance (namely for Oracle) but also let you provide your own implementation for parsing multi-line scripts through simple SPI `org.jboss.arquillian.persistence.spi.script.StatementSplitter`.
 =:
 
-- <i class="icon-star"></i> Direct access to DBUnit :=
+- icon:icon:fa-star[] Direct access to DBUnit :=
 Ability to inject DBUnit `DatabaseConnection` making it possible to interact with DBUnit directly in the tests.
 
 [source]
@@ -27,10 +27,10 @@ private DatabaseConnection databaseConnection;
 ----
 =:
 
-- <i class="icon-star"></i> New SPI module :=
+- icon:icon:fa-star[] New SPI module :=
 Through newly introduce SPI module you can now register your own datasource providers. This can be leveraged by frameworks such as Spring which can now do their own lookups (from application context) instead of relying on JNDI. =:
 
-- <i class="icon-star"></i> New extension point :=
+- icon:icon:fa-star[] New extension point :=
 We have also implemented extension point to define custom implementation of `org.dbunit.database.DatabaseSequenceFilter` which is used to seed and clean database by DBUnit. Out of the box we provide sequence filter strategy for Oracle. You can register it in `arquillian.xml` as part of _persistence-dbunit_
 
 [source]
@@ -40,7 +40,7 @@ We have also implemented extension point to define custom implementation of `org
 ----
 =:
 
-- <i class="icon-star"></i> Custom filtering strategy :=
+- icon:icon:fa-star[] Custom filtering strategy :=
 You can also define column filtering strategy when comparing datasets through `ShouldMatchDataSet` annotation. By simply providing an implementation of `org.dbunit.dataset.filter.IColumnFilter` and decorating your test with e.g. `CustomColumnFilter({FirstNameColumnFilter.class, LastNameColumnFilter.class})`. Filter classes are packaged automatically. =:
 
 This version comes with latest DBUnit 2.5.0.
