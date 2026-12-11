@@ -107,6 +107,17 @@ class SiteGenerationTest {
                 .contains("Aslak Knutsen"));
     }
 
+    /** Confirms the modules index uses its converted page rather than the generic generated index. */
+    @Test
+    void rendersModulesIndex() {
+        RestAssured.port = 8082;
+        String body = RestAssured.get("/modules/").then().statusCode(200).extract().asString();
+        assertTrue(body.contains("class=\"nav nav-list\""));
+        assertTrue(body.contains("Platforms"));
+        assertTrue(body.contains("Obsolete"));
+        assertTrue(body.contains("href=\"/modules/arquillian-core/\""));
+    }
+
     /** Confirms the contributors route renders the production card-grid structure. */
     @Test
     void rendersContributorsPage() {

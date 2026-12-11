@@ -1,0 +1,29 @@
+---
+title: Modules
+layout: default
+url: /modules/
+---
+++++
+<div class="well" style="padding: 8px 0">
+    <ul class="nav nav-list">
+        {#for module in generated:modules}
+        {#if module.slug == 'arquillian-core'}
+        <li class="nav-header"><i class="icon-home"></i> Platforms</li>
+        {/if}
+        {#if module.slug == 'smart-testing'}
+        <li class="nav-header"><i class="icon-move"></i> Tools</li>
+        {/if}
+        {#if module.slug == 'arquillian-algeron'}
+        <li class="nav-header"><i class="icon-road"></i> Extensions</li>
+        {/if}
+        <li><a href="{=module.url}">{=module.title}</a></li>
+        {/for}
+    </ul>
+</div>
+<br>
+<hr>
+<div style="padding: 0 10px">
+    <h2>Obsolete</h2>
+    <p><em>This part contains modules that we don't maintain anymore. If you are interested in picking any of them up from where we left please reach out to us through <a href="http://discuss.arquillian.org/">Arquillian forum</a>.</em></p>
+</div>
+++++
