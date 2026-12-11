@@ -3,22 +3,77 @@ layout: page
 title: Arquillian Nobles
 link: /community/nobles/
 ---
-<div id="content" style="margin-right: 3px"><img src="/images/arquillian_crown_icon_glossy_256.png" alt="Arquillian crown" style="float: right; margin-top: 0; margin-left: .5em;" width="150" height="150">
-<p>This page recognizes community members who helped shape Arquillian during each release cycle through code contributions, participation, or advocacy. We award each of them the title Arquillian Noble.</p>
-<p class="info">Community members may be crowned multiple times. Once a contributor becomes a team member, subsequent contributions are not listed here.</p>
 
-<h2>Release: 1.0.0.Final</h2>
-<table class="data"><thead><tr><th>Name</th><th>Contribution</th></tr></thead><tbody></tbody></table>
-<h2>Release: 1.0.0.Alpha5</h2>
-<table class="data"><thead><tr><th>Name</th><th>Contribution</th></tr></thead><tbody>
-<tr><td>Karel Piwko</td><td>Arquillian Drone (ARQ-291); dependency resolver API (SHRINKWRAP-140)</td></tr>
-<tr><td>David Allen</td><td>OpenEJB configuration (ARQ-379); <code>@EJB.mappedName</code> support (ARQ-167)</td></tr>
-<tr><td>Andy Gibson</td><td>Exception proxy between client/server (ARQ-299)</td></tr>
-<tr><td>Jason Porter</td><td>GlassFish remote 3.1 container (ARQ-323)</td></tr>
-</tbody></table>
-<h2>Release: 1.0.0.Alpha4</h2><table class="data"><thead><tr><th>Name</th><th>Contribution</th></tr></thead><tbody><tr><td>Jesper Pedersen</td><td>IronJacamar container adapter docs (ARQ-230)</td></tr></tbody></table>
-<h2>Release: 1.0.0.Alpha3</h2><table class="data"><thead><tr><th>Name</th><th>Contribution</th></tr></thead><tbody><tr><td>Jean Deruelle</td><td>Embedded Tomcat 6 container (ARQ-189)</td></tr><tr><td>Thomas Diesler</td><td>OSGi bundle testing (ARQ-188, ARQ-190, ARQ-193)</td></tr><tr><td>Ståle W. Pedersen</td><td>Performance extension (ARQ-147, ARQ-225)</td></tr><tr><td>Nicklas Karlsson</td><td>Integration test suite (ARQ-176)</td></tr><tr><td>Ken Gullaksen</td><td>Archive naming and container injection matrix</td></tr></tbody></table>
-<h2>Release: 1.0.0.Alpha2</h2><table class="data"><thead><tr><th>Name</th><th>Contribution</th></tr></thead><tbody><tr><td>German Escobar</td><td>Container configuration (ARQ-33)</td></tr><tr><td>Alejandro Montenegro</td><td>JBoss AS managed containers (ARQ-48)</td></tr></tbody></table>
-<h2>Advocates, Innovators and Early Adopters</h2>
-<ul><li>Pete Muir — Co-founder of Arquillian.</li><li>Cheyenne Weaver — Created Arquillian's visual identity.</li><li>Adrian Cole — Advocated Arquillian as a Java cloud power tool.</li><li>Paul Bakker — Created and maintains the Arquillian Forge plugin.</li><li>Jesper Pedersen — Implemented the IronJacamar container adapter.</li><li>German Escobar — Wrote about testing JMX CDI extensions.</li><li>Michael Schuetz — Created the Arquillian sandbox and quickstarts.</li><li>Adam Warski — Developed efficient database-oriented testing.</li><li>Markus Eisele — Covered Arquillian in Java Tech Journal.</li><li>Cosmin Martinconi — Created an automated webapp test suite for MyFaces.</li><li>John Ament, Stuart Douglas, Jordan Ganoff, Lincoln Baxter III, Mike Brock, Bob McWhirter, and Jim Crossley — Community advocates and contributors.</li></ul>
-<p>Thanks to everyone who has tweeted about <a href="https://twitter.com/search?q=%23Arquillian">#Arquillian</a>!</p></div>
+image:/images/arquillian_crown_icon_glossy_256.png[Arquillian crown, float=right, width=150, height=150] This page recognizes community members who helped shape Arquillian during each release cycle through code contributions, participation, or advocacy. We award each of them the title Arquillian Noble.
+
+[info]
+====
+Community members may be crowned multiple times. Once a contributor becomes a team member, subsequent contributions are not listed here.
+====
+
+== Release: 1.0.0.Final
+
+[.data,%header,cols="1,3"]
+|===
+|Name |Contribution
+|===
+
+== Release: 1.0.0.Alpha5
+
+[.data,%header,cols="1,3"]
+|===
+|Name |Contribution
+
+|Karel Piwko |Arquillian Drone (ARQ-291); dependency resolver API (SHRINKWRAP-140)
+|David Allen |OpenEJB configuration (ARQ-379); `@EJB.mappedName` support (ARQ-167)
+|Andy Gibson |Exception proxy between client/server (ARQ-299)
+|Jason Porter |GlassFish remote 3.1 container (ARQ-323)
+|===
+
+== Release: 1.0.0.Alpha4
+
+[.data,%header,cols="1,3"]
+|===
+|Name |Contribution
+
+|Jesper Pedersen |IronJacamar container adapter docs (ARQ-230)
+|===
+
+== Release: 1.0.0.Alpha3
+
+[.data,%header,cols="1,3"]
+|===
+|Name |Contribution
+
+|Jean Deruelle |Embedded Tomcat 6 container (ARQ-189)
+|Thomas Diesler |OSGi bundle testing (ARQ-188, ARQ-190, ARQ-193)
+|Ståle W. Pedersen |Performance extension (ARQ-147, ARQ-225)
+|Nicklas Karlsson |Integration test suite (ARQ-176)
+|Ken Gullaksen |Archive naming and container injection matrix
+|===
+
+== Release: 1.0.0.Alpha2
+
+[.data,%header,cols="1,3"]
+|===
+|Name |Contribution
+
+|German Escobar |Container configuration (ARQ-33)
+|Alejandro Montenegro |JBoss AS managed containers (ARQ-48)
+|===
+
+== Advocates, Innovators and Early Adopters
+
+* Pete Muir — Co-founder of Arquillian.
+* Cheyenne Weaver — Created Arquillian's visual identity.
+* Adrian Cole — Advocated Arquillian as a Java cloud power tool.
+* Paul Bakker — Created and maintains the Arquillian Forge plugin.
+* Jesper Pedersen — Implemented the IronJacamar container adapter.
+* German Escobar — Wrote about testing JMX CDI extensions.
+* Michael Schuetz — Created the Arquillian sandbox and quickstarts.
+* Adam Warski — Developed efficient database-oriented testing.
+* Markus Eisele — Covered Arquillian in Java Tech Journal.
+* Cosmin Martinconi — Created an automated webapp test suite for MyFaces.
+* John Ament, Stuart Douglas, Jordan Ganoff, Lincoln Baxter III, Mike Brock, Bob McWhirter, and Jim Crossley — Community advocates and contributors.
+
+Thanks to everyone who has tweeted about https://twitter.com/search?q=%23Arquillian[#Arquillian]!
